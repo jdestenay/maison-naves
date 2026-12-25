@@ -12,6 +12,8 @@
 <meta property="og:image" content="https://jdestenay.github.io/maison-naves/images/terrasse.jpg">
 <meta property="og:url" content="https://jdestenay.github.io/maison-naves/">
 <link rel="canonical" href="https://jdestenay.github.io/maison-naves/">
+<link rel="alternate" hreflang="fr" href="https://jdestenay.github.io/maison-naves/">
+<link rel="alternate" hreflang="en" href="https://jdestenay.github.io/maison-naves/en.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b3f'/%3E%3Cpath d='M4 25 13 10l5 8 3-4 7 11z' fill='%23f2c230'/%3E%3C/svg%3E">
 <style>
 :root {
@@ -51,6 +53,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
 .ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
 .ouverture p { max-width: 35rem; margin: 1.1rem 0 1.75rem; font-size: 1.15rem; line-height: 1.5; }
+.langue { position: absolute; z-index: 2; top: 1.25rem; right: var(--marge); padding: .5rem 1rem; border-radius: .5rem; background: rgba(15,42,45,.85); font-weight: 600; text-decoration: none; }
+.langue:hover { background: var(--sapin-fonce); }
 
 /* Repères */
 .reperes { background: var(--sapin); color: var(--blanc); }
@@ -126,6 +130,7 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
 <body>
 
 <header class="ouverture">
+  <a class="langue" href="en.html" lang="en" hreflang="en">English</a>
   <img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="100vw" width="1800" height="1012" fetchpriority="high" alt="Petit déjeuner servi sur la table en bois de la terrasse, face au jardin et aux montagnes">
   <div class="large">
     <h1>Une maison entre lac et montagne</h1>
