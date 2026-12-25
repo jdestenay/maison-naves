@@ -109,6 +109,19 @@ figcaption h3 { margin-bottom: .15rem; }
 .reserver { background: var(--sapin-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
 .reserver p { max-width: 36rem; margin: 1rem 0 1.75rem; color: #d5e3e4; }
+.question { max-width: 36rem; margin-top: 1.5rem; }
+.question summary { display: inline-block; padding: .5rem 0; font-weight: 600; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; list-style: none; }
+.question summary::-webkit-details-marker { display: none; }
+.question summary:hover { color: var(--tulipe); }
+.question form { display: grid; gap: 1.1rem; margin-top: 1rem; }
+.question form[hidden] { display: none; }
+.question label { display: grid; gap: .35rem; font-weight: 600; }
+.question input, .question textarea { width: 100%; padding: .75rem .9rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--blanc); color: var(--encre); font: inherit; font-weight: 400; }
+.question textarea { resize: vertical; }
+.question button { justify-self: start; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.question button:disabled { opacity: .6; cursor: default; }
+.question small { color: #b4c8ca; font-size: .9rem; line-height: 1.5; }
+.question .retour { margin: 1rem 0 0; color: var(--blanc); font-weight: 600; }
 footer { background: var(--sapin-fonce); color: #b4c8ca; font-size: .95rem; }
 footer .large { padding-block: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); }
 
@@ -322,8 +335,22 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   <section class="reserver">
     <div class="large">
       <h2>Envie de venir ?</h2>
-      <p>Les tarifs, le calendrier et les commentaires des voyageurs sont sur Airbnb. C'est aussi là que vous pouvez réserver ou poser une question à Jacques, votre hôte.</p>
+      <p>Les tarifs, le calendrier et les commentaires des voyageurs sont sur Airbnb. C'est là que vous pouvez réserver. Pour une question, vous pouvez aussi écrire à Jacques, votre hôte.</p>
       <a class="bouton" href="https://airbnb.com/h/naveslacmontagne" data-goatcounter-click="airbnb-fr-bas" data-goatcounter-title="Clic vers Airbnb (fr, bas de page)">Voir l'annonce sur Airbnb</a>
+      <details class="question">
+        <summary>Poser une question</summary>
+        <form action="https://api.web3forms.com/submit" method="POST" data-attente="Envoi en cours…" data-succes="Merci, votre question est envoyée. Jacques vous répondra par e-mail." data-echec="L'envoi n'a pas fonctionné. Réessayez, ou écrivez à Jacques depuis l'annonce Airbnb.">
+          <input type="hidden" name="access_key" value="c536fd48-8c5b-4a33-9fd8-fecfea058e5f">
+          <input type="hidden" name="subject" value="Question depuis le site de la maison (fr)">
+          <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
+          <label>Votre nom<input type="text" name="name" autocomplete="name" required></label>
+          <label>Votre e-mail<input type="email" name="email" autocomplete="email" required></label>
+          <label>Votre question<textarea name="message" rows="5" required></textarea></label>
+          <button class="bouton" type="submit">Envoyer</button>
+          <small>Votre e-mail sert uniquement à vous répondre. Le message est transmis par le service Web3Forms.</small>
+        </form>
+        <p class="retour" role="status"></p>
+      </details>
     </div>
   </section>
 </main>
@@ -364,6 +391,25 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
     if (e.key === 'ArrowRight') montrer(rang + 1);
   });
   boite.addEventListener('click', function (e) { if (e.target === boite) boite.close(); });
+})();
+(function () {
+  var form = document.querySelector('.question form');
+  var retour = document.querySelector('.question .retour');
+  var bouton = form.querySelector('button');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    bouton.disabled = true;
+    retour.textContent = form.dataset.attente;
+    fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.success) throw new Error(r.message);
+        form.hidden = true;
+        retour.textContent = form.dataset.succes;
+      })
+      .catch(function () { retour.textContent = form.dataset.echec; })
+      .then(function () { bouton.disabled = false; });
+  });
 })();
 </script>
 <script data-goatcounter="https://maison-naves.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
