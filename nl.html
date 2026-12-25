@@ -83,7 +83,11 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
 figcaption h3 { margin-bottom: .15rem; }
 
-.chambres { background: var(--blanc); }
+.chambres, .piscine { background: var(--blanc); }
+
+/* Piscine */
+.bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.bassin .photo:first-child { grid-column: 1 / -1; }
 
 /* Saisons */
 .saisons { background: var(--sapin); color: var(--blanc); }
@@ -144,6 +148,9 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   .duo { grid-template-columns: 5fr 7fr; }
   .duo.inverse { grid-template-columns: 7fr 5fr; }
   .pieces { grid-template-columns: repeat(3, 1fr); }
+  .bassin { grid-template-columns: 2fr 1fr; }
+  .bassin .photo:first-child { position: relative; grid-column: 1; grid-row: span 2; }
+  .bassin .photo:first-child img { position: absolute; inset: 0; height: 100%; }
   .trio { grid-template-columns: repeat(3, 1fr); }
   .colonnes { grid-template-columns: repeat(4, 1fr); }
 }
@@ -161,6 +168,7 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   "sameAs": "https://airbnb.com/h/naveslacmontagne",
   "image": [
     "https://maison.destenay.eu/images/terrasse.jpg",
+    "https://maison.destenay.eu/images/piscine-baignade.jpg",
     "https://maison.destenay.eu/images/piscine.jpg",
     "https://maison.destenay.eu/images/maison-printemps.jpg",
     "https://maison.destenay.eu/images/salon.jpg",
@@ -221,6 +229,18 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
 </div>
 
 <main>
+  <section class="piscine">
+    <div class="large">
+      <h2>In de zomer een zwembad met uitzicht op de bergen</h2>
+      <p class="chapo">Van juli tot begin september staat het opzetzwembad met een doorsnede van 4,57 m in de tuin, met een hangmat er vlak naast. De ladder kan worden weggehaald, een geruststelling als er kinderen zijn.</p>
+      <div class="bassin">
+        <button class="photo" type="button"><img src="images/piscine-baignade.jpg" srcset="images/piscine-baignade-800.jpg 800w, images/piscine-baignade.jpg 1800w" sizes="(min-width: 60rem) 48rem, 90vw" width="1800" height="1014" loading="lazy" alt="Zwemster van achteren gezien, leunend op de rand van het zwembad, met uitzicht op de bergen"></button>
+        <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 60rem) 24rem, 45vw" width="1800" height="1014" loading="lazy" alt="Opzetzwembad en hangmat in de tuin, met de bergen op de achtergrond"></button>
+        <button class="photo" type="button"><img src="images/piscine-transat.jpg" srcset="images/piscine-transat-800.jpg 800w, images/piscine-transat.jpg 1435w" sizes="(min-width: 60rem) 24rem, 45vw" width="1435" height="881" loading="lazy" alt="Ligstoel en lavendel in de tuin, naast het zwembad"></button>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="large duo">
       <div class="texte">
@@ -303,9 +323,9 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
       <h2>'s Zomers in de tuin, 's winters dicht bij de pistes</h2>
       <div class="grille">
         <div>
-          <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Opzetzwembad en hangmat in de tuin, met de bergen op de achtergrond"></button>
+          <button class="photo" type="button"><img src="images/jardin-tilleul.jpg" srcset="images/jardin-tilleul-800.jpg 800w, images/jardin-tilleul.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Tuinstoelen in de schaduw van de grote linde, met uitzicht op de bergen"></button>
           <h3>Zomer</h3>
-          <p>Het opzetzwembad met een doorsnede van 4,57 m is open van juli tot begin september, met een hangmat er vlak naast. De ladder kan worden weggehaald, een geruststelling als er kinderen zijn. Het meer ligt op 13 minuten rijden.</p>
+          <p>De dag gaat voorbij tussen het zwembad, de hangmat en de stoelen in de schaduw van de linde. Het meer van Annecy ligt op 13 minuten rijden.</p>
         </div>
         <div>
           <button class="photo" type="button"><img src="images/maison-neige.jpg" srcset="images/maison-neige-800.jpg 800w, images/maison-neige.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Het huis en de tuin in de sneeuw, met volop zon"></button>

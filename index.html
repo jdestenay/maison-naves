@@ -84,7 +84,11 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
 figcaption h3 { margin-bottom: .15rem; }
 
-.chambres { background: var(--blanc); }
+.chambres, .piscine { background: var(--blanc); }
+
+/* Piscine */
+.bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.bassin .photo:first-child { grid-column: 1 / -1; }
 
 /* Saisons */
 .saisons { background: var(--sapin); color: var(--blanc); }
@@ -145,6 +149,9 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   .duo { grid-template-columns: 5fr 7fr; }
   .duo.inverse { grid-template-columns: 7fr 5fr; }
   .pieces { grid-template-columns: repeat(3, 1fr); }
+  .bassin { grid-template-columns: 2fr 1fr; }
+  .bassin .photo:first-child { position: relative; grid-column: 1; grid-row: span 2; }
+  .bassin .photo:first-child img { position: absolute; inset: 0; height: 100%; }
   .trio { grid-template-columns: repeat(3, 1fr); }
   .colonnes { grid-template-columns: repeat(4, 1fr); }
 }
@@ -162,6 +169,7 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   "sameAs": "https://airbnb.com/h/naveslacmontagne",
   "image": [
     "https://maison.destenay.eu/images/terrasse.jpg",
+    "https://maison.destenay.eu/images/piscine-baignade.jpg",
     "https://maison.destenay.eu/images/piscine.jpg",
     "https://maison.destenay.eu/images/maison-printemps.jpg",
     "https://maison.destenay.eu/images/salon.jpg",
@@ -222,6 +230,18 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
 </div>
 
 <main>
+  <section class="piscine">
+    <div class="large">
+      <h2>L'été, une piscine face aux montagnes</h2>
+      <p class="chapo">De juillet à début septembre, la piscine hors sol de 4,57 m est installée dans le jardin, avec un hamac juste à côté. Son échelle s'enlève, ce qui rassure avec des enfants.</p>
+      <div class="bassin">
+        <button class="photo" type="button"><img src="images/piscine-baignade.jpg" srcset="images/piscine-baignade-800.jpg 800w, images/piscine-baignade.jpg 1800w" sizes="(min-width: 60rem) 48rem, 90vw" width="1800" height="1014" loading="lazy" alt="Baigneuse vue de dos, accoudée au bord de la piscine, face aux montagnes"></button>
+        <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 60rem) 24rem, 45vw" width="1800" height="1014" loading="lazy" alt="Piscine hors sol et hamac dans le jardin, avec les montagnes derrière"></button>
+        <button class="photo" type="button"><img src="images/piscine-transat.jpg" srcset="images/piscine-transat-800.jpg 800w, images/piscine-transat.jpg 1435w" sizes="(min-width: 60rem) 24rem, 45vw" width="1435" height="881" loading="lazy" alt="Transat et lavande dans le jardin, à côté de la piscine"></button>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="large duo">
       <div class="texte">
@@ -304,9 +324,9 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
       <h2>L'été au jardin, l'hiver près des pistes</h2>
       <div class="grille">
         <div>
-          <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Piscine hors sol et hamac dans le jardin, avec les montagnes derrière"></button>
+          <button class="photo" type="button"><img src="images/jardin-tilleul.jpg" srcset="images/jardin-tilleul-800.jpg 800w, images/jardin-tilleul.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Salon de jardin à l'ombre du grand tilleul, face aux montagnes"></button>
           <h3>L'été</h3>
-          <p>La piscine hors sol de 4,57 m est ouverte de juillet à début septembre, avec un hamac juste à côté. Son échelle s'enlève, ce qui rassure avec des enfants. Le lac est à 13 minutes en voiture.</p>
+          <p>La journée se passe entre la piscine, le hamac et les fauteuils à l'ombre du tilleul. Le lac d'Annecy est à 13 minutes en voiture.</p>
         </div>
         <div>
           <button class="photo" type="button"><img src="images/maison-neige.jpg" srcset="images/maison-neige-800.jpg 800w, images/maison-neige.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="La maison et son jardin sous la neige, par grand soleil"></button>

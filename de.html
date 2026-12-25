@@ -83,7 +83,11 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
 figcaption h3 { margin-bottom: .15rem; }
 
-.chambres { background: var(--blanc); }
+.chambres, .piscine { background: var(--blanc); }
+
+/* Piscine */
+.bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.bassin .photo:first-child { grid-column: 1 / -1; }
 
 /* Saisons */
 .saisons { background: var(--sapin); color: var(--blanc); }
@@ -144,6 +148,9 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   .duo { grid-template-columns: 5fr 7fr; }
   .duo.inverse { grid-template-columns: 7fr 5fr; }
   .pieces { grid-template-columns: repeat(3, 1fr); }
+  .bassin { grid-template-columns: 2fr 1fr; }
+  .bassin .photo:first-child { position: relative; grid-column: 1; grid-row: span 2; }
+  .bassin .photo:first-child img { position: absolute; inset: 0; height: 100%; }
   .trio { grid-template-columns: repeat(3, 1fr); }
   .colonnes { grid-template-columns: repeat(4, 1fr); }
 }
@@ -161,6 +168,7 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   "sameAs": "https://airbnb.com/h/naveslacmontagne",
   "image": [
     "https://maison.destenay.eu/images/terrasse.jpg",
+    "https://maison.destenay.eu/images/piscine-baignade.jpg",
     "https://maison.destenay.eu/images/piscine.jpg",
     "https://maison.destenay.eu/images/maison-printemps.jpg",
     "https://maison.destenay.eu/images/salon.jpg",
@@ -221,6 +229,18 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
 </div>
 
 <main>
+  <section class="piscine">
+    <div class="large">
+      <h2>Im Sommer ein Pool mit Blick auf die Berge</h2>
+      <p class="chapo">Von Juli bis Anfang September steht der Aufstellpool mit 4,57 m Durchmesser im Garten, eine Hängematte gleich daneben. Die Leiter lässt sich abnehmen, was mit Kindern beruhigend ist.</p>
+      <div class="bassin">
+        <button class="photo" type="button"><img src="images/piscine-baignade.jpg" srcset="images/piscine-baignade-800.jpg 800w, images/piscine-baignade.jpg 1800w" sizes="(min-width: 60rem) 48rem, 90vw" width="1800" height="1014" loading="lazy" alt="Badende von hinten, an den Poolrand gelehnt, mit Blick auf die Berge"></button>
+        <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 60rem) 24rem, 45vw" width="1800" height="1014" loading="lazy" alt="Aufstellpool und Hängematte im Garten, dahinter die Berge"></button>
+        <button class="photo" type="button"><img src="images/piscine-transat.jpg" srcset="images/piscine-transat-800.jpg 800w, images/piscine-transat.jpg 1435w" sizes="(min-width: 60rem) 24rem, 45vw" width="1435" height="881" loading="lazy" alt="Sonnenliege und Lavendel im Garten neben dem Pool"></button>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="large duo">
       <div class="texte">
@@ -303,9 +323,9 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
       <h2>Im Sommer in den Garten, im Winter auf die Piste</h2>
       <div class="grille">
         <div>
-          <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Aufstellpool und Hängematte im Garten, dahinter die Berge"></button>
+          <button class="photo" type="button"><img src="images/jardin-tilleul.jpg" srcset="images/jardin-tilleul-800.jpg 800w, images/jardin-tilleul.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Gartensessel im Schatten der großen Linde mit Blick auf die Berge"></button>
           <h3>Sommer</h3>
-          <p>Der Aufstellpool mit 4,57 m Durchmesser ist von Juli bis Anfang September nutzbar, eine Hängematte steht gleich daneben. Die Leiter lässt sich abnehmen, was mit Kindern beruhigend ist. Der See ist 13 Autominuten entfernt.</p>
+          <p>Der Tag vergeht zwischen Pool, Hängematte und den Sesseln im Schatten der Linde. Der See von Annecy ist 13 Autominuten entfernt.</p>
         </div>
         <div>
           <button class="photo" type="button"><img src="images/maison-neige.jpg" srcset="images/maison-neige-800.jpg 800w, images/maison-neige.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Das Haus und der Garten im Schnee bei strahlendem Sonnenschein"></button>
