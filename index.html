@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison entre lac et montagne à Nâves-Parmelan, près d'Annecy</title>
+<meta name="description" content="Maison de vacances pour 8 personnes à Nâves-Parmelan, à 18 minutes d'Annecy : vue sur les montagnes, grand jardin, piscine l'été, cheminée. Réservation sur Airbnb.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Maison entre lac et montagne à Nâves-Parmelan">
+<meta property="og:description" content="4 chambres, 8 personnes, vue sur les montagnes, à 18 minutes d'Annecy.">
+<meta property="og:image" content="https://jdestenay.github.io/maison-naves/images/terrasse.jpg">
+<meta property="og:url" content="https://jdestenay.github.io/maison-naves/">
+<link rel="canonical" href="https://jdestenay.github.io/maison-naves/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b3f'/%3E%3Cpath d='M4 25 13 10l5 8 3-4 7 11z' fill='%23f2c230'/%3E%3C/svg%3E">
+<style>
+:root {
+  --sapin: #173b3f;
+  --sapin-fonce: #0f2a2d;
+  --tulipe: #f2c230;
+  --tulipe-vif: #ffd350;
+  --neige: #f5f8f8;
+  --blanc: #ffffff;
+  --encre: #1b2a2c;
+  --brume: #55686b;
+  --trait: #d3dedf;
+  --marge: clamp(1.25rem, 5vw, 4.5rem);
+  --police: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--neige); color: var(--encre); font: 400 1.0625rem/1.65 var(--police); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2 { font-weight: 700; letter-spacing: -.022em; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.75rem); color: var(--sapin); }
+h3 { font-size: 1.15rem; line-height: 1.3; color: var(--sapin); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--tulipe); outline-offset: 3px; }
+.large { max-width: 78rem; margin-inline: auto; padding-inline: var(--marge); }
+section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.chapo { max-width: 38rem; margin-top: 1rem; color: var(--brume); }
+
+.bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--tulipe); color: var(--sapin-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
+.bouton:hover { background: var(--tulipe-vif); }
+
+/* Ouverture */
+.ouverture { position: relative; min-height: min(92vh, 52rem); display: flex; align-items: flex-end; background: var(--sapin-fonce); color: var(--blanc); }
+.ouverture > img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 45% 40%; }
+.ouverture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,30,33,.9) 0%, rgba(10,30,33,.6) 38%, rgba(10,30,33,0) 72%); }
+.ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
+.ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
+.ouverture p { max-width: 35rem; margin: 1.1rem 0 1.75rem; font-size: 1.15rem; line-height: 1.5; }
+
+/* Repères */
+.reperes { background: var(--sapin); color: var(--blanc); }
+.reperes ul { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1.25rem; list-style: none; }
+.reperes strong { color: var(--tulipe); }
+
+/* Présentation */
+.duo { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.duo p + p { margin-top: 1rem; }
+.duo .texte p:first-of-type { margin-top: 1.25rem; }
+
+/* Photos */
+.photo { display: block; width: 100%; padding: 0; border: 0; border-radius: .5rem; overflow: hidden; background: var(--trait); cursor: zoom-in; }
+.photo img { aspect-ratio: 16 / 10; object-fit: cover; }
+.grille { display: grid; gap: 2rem 1.5rem; margin-top: 2.5rem; }
+figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
+figcaption h3 { margin-bottom: .15rem; }
+
+.chambres { background: var(--blanc); }
+
+/* Saisons */
+.saisons { background: var(--sapin); color: var(--blanc); }
+.saisons h2, .saisons h3 { color: var(--blanc); }
+.saisons h3 { font-size: 1.5rem; margin: 1.25rem 0 .4rem; }
+.saisons p { color: #d5e3e4; }
+.saisons .grille { gap: 2.5rem; }
+
+/* Distances */
+.trajets { margin-top: 1.5rem; border-top: 1px solid var(--trait); }
+.trajets div { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; padding: .7rem 0; border-bottom: 1px solid var(--trait); }
+.trajets dd { font-weight: 700; color: var(--sapin); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.trajets small { display: block; color: var(--brume); font-size: .95rem; line-height: 1.4; }
+.trio { display: grid; gap: 1.5rem; margin-top: 3rem; }
+
+/* Pratique */
+.pratique { background: var(--blanc); }
+.colonnes { display: grid; gap: 2.25rem; margin-top: 2.5rem; }
+.colonnes ul { margin-top: .6rem; padding-left: 1.1rem; }
+.colonnes li { margin-bottom: .35rem; }
+.colonnes li::marker { color: var(--brume); }
+
+/* Réservation */
+.reserver { background: var(--sapin-fonce); color: var(--blanc); }
+.reserver h2 { color: var(--blanc); max-width: 20ch; }
+.reserver p { max-width: 36rem; margin: 1rem 0 1.75rem; color: #d5e3e4; }
+footer { background: var(--sapin-fonce); color: #b4c8ca; font-size: .95rem; }
+footer .large { padding-block: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); }
+
+/* Agrandissement */
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 1rem; border: 0; background: #081618; color: var(--blanc); }
+dialog[open] { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: .75rem; }
+dialog img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+dialog button { font: inherit; font-weight: 600; padding: .6rem 1.1rem; border: 1px solid rgba(255,255,255,.45); border-radius: .5rem; background: transparent; color: inherit; cursor: pointer; }
+dialog button:hover { background: rgba(255,255,255,.12); }
+dialog .fermer { justify-self: end; }
+dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem 1.25rem; text-align: center; }
+@media (max-width: 40rem) { dialog .bas span { order: -1; flex-basis: 100%; } }
+
+@media (min-width: 40rem) {
+  .grille, .trio { grid-template-columns: 1fr 1fr; }
+  .colonnes { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 60rem) {
+  .duo { grid-template-columns: 5fr 7fr; }
+  .duo.inverse { grid-template-columns: 7fr 5fr; }
+  .pieces { grid-template-columns: repeat(3, 1fr); }
+  .trio { grid-template-columns: repeat(3, 1fr); }
+  .colonnes { grid-template-columns: repeat(4, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bouton { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="ouverture">
+  <img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="100vw" width="1800" height="1012" fetchpriority="high" alt="Petit déjeuner servi sur la table en bois de la terrasse, face au jardin et aux montagnes">
+  <div class="large">
+    <h1>Une maison entre lac et montagne</h1>
+    <p>À Nâves-Parmelan, à 18 minutes d'Annecy : 4 chambres pour 8 personnes, un grand jardin au calme et les montagnes en face de la terrasse.</p>
+    <a class="bouton" href="https://airbnb.com/h/naveslacmontagne">Voir les disponibilités sur Airbnb</a>
+  </div>
+</header>
+
+<div class="reperes">
+  <ul class="large">
+    <li><strong>4,97 / 5</strong> sur Airbnb (39 commentaires, décembre 2026)</li>
+    <li><strong>3 étoiles</strong>, meublé de tourisme classé</li>
+    <li><strong>175 m²</strong> sur un terrain de 2 600 m²</li>
+  </ul>
+</div>
+
+<main>
+  <section>
+    <div class="large duo">
+      <div class="texte">
+        <h2>Au calme, entourée de champs et de forêts</h2>
+        <p>La maison est au bout d'une voie sans issue. Le matin, on se réveille avec le chant des oiseaux, et la terrasse couverte permet de manger dehors même quand un orage passe.</p>
+        <p>Dans le jardin, un grand tilleul fait de l'ombre au salon d'extérieur. Il y a aussi un barbecue en brique et de la place pour jouer : badminton, mölkky, croquet et jeux de boules sont à disposition.</p>
+      </div>
+      <button class="photo" type="button"><img src="images/maison-printemps.jpg" srcset="images/maison-printemps-800.jpg 800w, images/maison-printemps.jpg 1800w" sizes="(min-width: 60rem) 45rem, 90vw" width="1800" height="1018" loading="lazy" alt="La maison en bois et crépi clair au printemps, avec sa véranda vitrée et son balcon"></button>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="large">
+      <h2>Les pièces à vivre</h2>
+      <p class="chapo">Au rez-de-chaussée, le salon et la salle à manger font 55 m² et se prolongent par une véranda ouverte sur le jardin.</p>
+      <div class="grille pieces">
+        <figure>
+          <button class="photo" type="button"><img src="images/salon.jpg" srcset="images/salon-800.jpg 800w, images/salon.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Salon lumineux avec grand canapé d'angle et baies vitrées"></button>
+          <figcaption><h3>Le salon</h3>Un grand canapé, la télévision et beaucoup de lumière.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/cheminee.jpg" srcset="images/cheminee-800.jpg 800w, images/cheminee.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Feu allumé dans la cheminée en pierre du salon"></button>
+          <figcaption><h3>La cheminée</h3>Pour les soirées d'hiver et les retours de ski.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/veranda.jpg" srcset="images/veranda-800.jpg 800w, images/veranda.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Véranda en bois avec bureau, fauteuils et vue sur le jardin"></button>
+          <figcaption><h3>La véranda</h3>Un bureau face au jardin et la fibre, pour travailler ou non.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/cuisine.jpg" srcset="images/cuisine-800.jpg 800w, images/cuisine.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Cuisine équipée en bois et carrelage, avec machine à café, bouilloire et grille-pain"></button>
+          <figcaption><h3>La cuisine</h3>Lave-vaisselle, four, Nespresso, appareils à raclette et à fondue.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/salle-de-jeux.jpg" srcset="images/salle-de-jeux-800.jpg 800w, images/salle-de-jeux.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="Salle de jeux au mur orange, avec grande table en bois et canapé"></button>
+          <figcaption><h3>La salle de jeux</h3>Au sous-sol, une grande table pour les jeux de société ou les ateliers créatifs.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/ping-pong.jpg" srcset="images/ping-pong-800.jpg 800w, images/ping-pong.jpg 1800w" sizes="(min-width: 60rem) 24rem, (min-width: 40rem) 45vw, 90vw" width="1800" height="811" loading="lazy" alt="Table de ping-pong et espace de gymnastique au sous-sol"></button>
+          <figcaption><h3>Ping-pong et gym</h3>De quoi se dépenser quand il pleut.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chambres">
+    <div class="large">
+      <h2>Quatre chambres, huit couchages</h2>
+      <p class="chapo">Les lits sont faits à votre arrivée et les serviettes de toilette sont fournies. Chaque chambre a un ventilateur et une couette adaptée à la saison.</p>
+      <div class="grille">
+        <figure>
+          <button class="photo" type="button"><img src="images/chambre-balcon.jpg" srcset="images/chambre-balcon-800.jpg 800w, images/chambre-balcon.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Chambre au papier peint à fleurs, ouverte sur un balcon en bois"></button>
+          <figcaption><h3>La chambre au balcon</h3>À l'étage, lit de 160.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/chambre-cinema.jpg" srcset="images/chambre-cinema-800.jpg 800w, images/chambre-cinema.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Grande chambre mansardée avec lit double et canapé vert"></button>
+          <figcaption><h3>La chambre home cinéma</h3>À l'étage, lit de 160, canapé, deuxième télévision et DVD.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/chambre-lits-simples.jpg" srcset="images/chambre-lits-simples-800.jpg 800w, images/chambre-lits-simples.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1350" loading="lazy" alt="Chambre mansardée avec deux lits simples"></button>
+          <figcaption><h3>La chambre mansardée</h3>À l'étage, deux lits simples ou un lit de 160, au choix.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/chambre-rdc.jpg" srcset="images/chambre-rdc-800.jpg 800w, images/chambre-rdc.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Chambre du rez-de-chaussée avec lit double et fenêtre sur la verdure"></button>
+          <figcaption><h3>La chambre du rez-de-chaussée</h3>Lit de 140 et salle de douche privative.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/salle-de-bain.jpg" srcset="images/salle-de-bain-800.jpg 800w, images/salle-de-bain.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1350" loading="lazy" alt="Salle de bain claire avec baignoire"></button>
+          <figcaption><h3>La salle de bain</h3>À l'étage, avec baignoire. WC séparés à chaque niveau.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/salle-de-douche.jpg" srcset="images/salle-de-douche-800.jpg 800w, images/salle-de-douche.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="Salle de douche avec cabine vitrée et vasque"></button>
+          <figcaption><h3>La salle de douche</h3>Au rez-de-chaussée, attenante à la chambre.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="saisons">
+    <div class="large">
+      <h2>L'été au jardin, l'hiver près des pistes</h2>
+      <div class="grille">
+        <div>
+          <button class="photo" type="button"><img src="images/piscine.jpg" srcset="images/piscine-800.jpg 800w, images/piscine.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1014" loading="lazy" alt="Piscine hors sol et hamac dans le jardin, avec les montagnes derrière"></button>
+          <h3>L'été</h3>
+          <p>La piscine hors sol de 4,57 m est ouverte de juillet à début septembre, avec un hamac juste à côté. Son échelle s'enlève, ce qui rassure avec des enfants. Le lac est à 13 minutes en voiture.</p>
+        </div>
+        <div>
+          <button class="photo" type="button"><img src="images/maison-neige.jpg" srcset="images/maison-neige-800.jpg 800w, images/maison-neige.jpg 1800w" sizes="(min-width: 40rem) 45vw, 90vw" width="1800" height="1012" loading="lazy" alt="La maison et son jardin sous la neige, par grand soleil"></button>
+          <h3>L'hiver</h3>
+          <p>La Clusaz et Le Grand-Bornand sont à une demi-heure environ pour le ski alpin. Le plateau des Glières est à 35 minutes pour le ski de fond et les raquettes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="large">
+      <div class="duo inverse">
+        <button class="photo" type="button"><img src="images/vue-montagnes.jpg" srcset="images/vue-montagnes-800.jpg 800w, images/vue-montagnes.jpg 1800w" sizes="(min-width: 60rem) 45rem, 90vw" width="1800" height="1012" loading="lazy" alt="Vue depuis la maison sur les champs, la forêt et les montagnes encore enneigées"></button>
+        <div>
+          <h2>Autour de la maison</h2>
+          <dl class="trajets">
+            <div><dt>Cascade de Nâves</dt><dd>10 min à pied</dd></div>
+            <div><dt>Rivière du Fier</dt><dd>15 min à pied</dd></div>
+            <div><dt>Villaz<small>Supérette, boulangerie, fromagerie, pharmacie</small></dt><dd>2 km</dd></div>
+            <div><dt>Lac d'Annecy</dt><dd>13 min</dd></div>
+            <div><dt>Annecy</dt><dd>18 min</dd></div>
+            <div><dt>La Clusaz, Le Grand-Bornand</dt><dd>30 à 35 min</dd></div>
+            <div><dt>Plateau des Glières</dt><dd>35 min</dd></div>
+            <div><dt>Chamonix</dt><dd>1 h 15</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="trio">
+        <figure>
+          <button class="photo" type="button"><img src="images/lac-hauteurs.jpg" srcset="images/lac-hauteurs-800.jpg 800w, images/lac-hauteurs.jpg 1800w" sizes="(min-width: 60rem) 24rem, 90vw" width="1800" height="1012" loading="lazy" alt="Le lac d'Annecy vu depuis les hauteurs"></button>
+          <figcaption>Le lac d'Annecy vu des hauteurs</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/village.jpg" srcset="images/village-800.jpg 800w, images/village.jpg 1800w" sizes="(min-width: 60rem) 24rem, 90vw" width="1800" height="1012" loading="lazy" alt="Le clocher du village et le Parmelan enneigé"></button>
+          <figcaption>Le Parmelan vu du village</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="images/pistes.jpg" srcset="images/pistes-800.jpg 800w, images/pistes.jpg 1800w" sizes="(min-width: 60rem) 24rem, 90vw" width="1800" height="1012" loading="lazy" alt="Télésiège et sapins enneigés au Grand-Bornand"></button>
+          <figcaption>Les pistes du Grand-Bornand</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="pratique">
+    <div class="large">
+      <h2>Bon à savoir</h2>
+      <div class="colonnes">
+        <div>
+          <h3>Équipements</h3>
+          <ul><li>Wifi par la fibre</li><li>3 bureaux pour travailler</li><li>2 télévisions</li><li>Lave-linge</li><li>4 places de parking</li></ul>
+        </div>
+        <div>
+          <h3>Avec des enfants</h3>
+          <ul><li>Lit parapluie</li><li>Chaise haute et rehausseur</li><li>Livres et jeux de société</li><li>Jeux d'extérieur</li></ul>
+        </div>
+        <div>
+          <h3>Arrivée et départ</h3>
+          <ul><li>Arrivée entre 13 h et 18 h</li><li>Départ avant 12 h</li><li>Arrivée autonome possible</li></ul>
+        </div>
+        <div>
+          <h3>À noter</h3>
+          <ul><li>Animaux non admis</li><li>Maison non-fumeur</li><li>Pas de fêtes</li><li>Pas de recharge pour voiture électrique</li><li>Jardin non clos</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserver">
+    <div class="large">
+      <h2>Envie de venir ?</h2>
+      <p>Les tarifs, le calendrier et les commentaires des voyageurs sont sur Airbnb. C'est aussi là que vous pouvez réserver ou poser une question à Jacques, votre hôte.</p>
+      <a class="bouton" href="https://airbnb.com/h/naveslacmontagne">Voir l'annonce sur Airbnb</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="large">Nâves-Parmelan, Haute-Savoie. Meublé de tourisme classé 3 étoiles, enregistrement n° 74198000009BM.</div>
+</footer>
+
+<dialog aria-label="Photo agrandie">
+  <button class="fermer" type="button">Fermer</button>
+  <img src="data:," alt="">
+  <div class="bas"><button class="avant" type="button">Précédente</button><span></span><button class="apres" type="button">Suivante</button></div>
+</dialog>
+
+<script>
+(function () {
+  var boite = document.querySelector('dialog');
+  var grande = boite.querySelector('img');
+  var legende = boite.querySelector('span');
+  var photos = Array.prototype.slice.call(document.querySelectorAll('.photo'));
+  var rang = 0;
+  function montrer(i) {
+    rang = (i + photos.length) % photos.length;
+    var source = photos[rang].querySelector('img');
+    grande.src = source.getAttribute('src');
+    grande.alt = source.alt;
+    legende.textContent = source.alt;
+  }
+  photos.forEach(function (bouton, i) {
+    bouton.setAttribute('aria-label', 'Agrandir : ' + bouton.querySelector('img').alt);
+    bouton.addEventListener('click', function () { montrer(i); boite.showModal(); });
+  });
+  boite.querySelector('.fermer').addEventListener('click', function () { boite.close(); });
+  boite.querySelector('.avant').addEventListener('click', function () { montrer(rang - 1); });
+  boite.querySelector('.apres').addEventListener('click', function () { montrer(rang + 1); });
+  boite.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') montrer(rang - 1);
+    if (e.key === 'ArrowRight') montrer(rang + 1);
+  });
+  boite.addEventListener('click', function (e) { if (e.target === boite) boite.close(); });
+})();
+</script>
+</body>
+</html>
