@@ -76,6 +76,24 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .reperes ul { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1.25rem; list-style: none; }
 .reperes strong { color: var(--tulipe); }
 
+/* Points forts */
+.atouts { padding-block: clamp(2.75rem, 6vw, 4.5rem); }
+.atouts ul { display: grid; margin: 0; padding: 0; list-style: none; }
+.atouts li { display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; align-items: start; }
+.atouts svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.atouts p { color: var(--brume); line-height: 1.45; }
+.atouts .vedettes { gap: 1rem; margin-block: 2rem 2.25rem; }
+.vedettes li { padding: 1.4rem; border-radius: .5rem; background: var(--sapin); color: var(--blanc); }
+.vedettes svg { width: 3.25rem; height: 3.25rem; padding: .6rem; border-radius: .5rem; background: var(--tulipe); color: var(--sapin-fonce); }
+.vedettes h3 { color: var(--blanc); font-size: 1.35rem; }
+.vedettes p { margin-top: .25rem; color: #d5e3e4; }
+.details { gap: 1.4rem 1.75rem; }
+.details svg { width: 1.9rem; height: 1.9rem; color: var(--sapin); }
+.details h3 { font-size: 1.0625rem; }
+.details p { font-size: .98rem; }
+@media (min-width: 40rem) { .details { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 60rem) { .vedettes { grid-template-columns: repeat(3, 1fr); } .details { grid-template-columns: repeat(4, 1fr); } }
+
 /* Présentation */
 .duo { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .duo p + p { margin-top: 1rem; }
@@ -239,6 +257,27 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 </div>
 
 <main>
+  <section class="atouts">
+    <div class="large">
+      <h2>Highlights</h2>
+      <ul class="vedettes">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 7 2.5-4L22 20z"/><circle cx="17.5" cy="5" r="2"/></svg><div><h3>Exceptional view</h3><p>The mountains right in front of the terrace and garden.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4C10 4 4 8 4 14c0 3 2 5 5 5 7 0 11-6 11-15z"/><path d="M3 21c3-6 7-9 11-11"/></svg><div><h3>Peace and quiet</h3><p>A no-through road, between fields and woods.</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16c2 0 2-1.5 5-1.5s3 1.5 5 1.5 2-1.5 5-1.5 3 1.5 5 1.5M2 20.500c2 0 2-1.500 5-1.500s3 1.500 5 1.500 2-1.500 5-1.500 3 1.500 5 1.500M8 14V5.500a2 2 0 0 1 4 0M16 14V5.500a2 2 0 0 1 4 0M8 9.500h8"/></svg><div><h3>Swimming pool</h3><p>In the garden, from July to early September.</p></div></li>
+      </ul>
+      <ul class="details">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19v-6h18v6M3 16.500h18M5 13V6h14v7M8 13v-2.500h8V13"/></svg><div><h3>5 beds</h3><p>Two 160 cm beds, one 140 cm bed and two single beds</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM6 12V5.500a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/></svg><div><h3>2 bathrooms, 2 toilets</h3><p>Bathtub upstairs, shower on the ground floor</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 9.500a14 14 0 0 1 19 0M6 13a9 9 0 0 1 12 0M9.200 16.300a4.500 4.500 0 0 1 5.600 0"/><circle cx="12" cy="19.500" r=".6"/></svg><div><h3>Fast Wi-Fi</h3><p>Fibre broadband</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="3"/><path d="M9.500 17V7.500H13a3 3 0 0 1 0 6H9.500"/></svg><div><h3>Free parking</h3><p>4 spaces</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="9.500" r="6.500"/><path d="m14.500 14 5 5.500M5.500 14 15 5.500"/><circle cx="19.500" cy="11" r="1.500"/></svg><div><h3>Table tennis and gym area</h3><p>In the basement</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 16l3-2.500"/><circle cx="12" cy="8" r="5.500"/><path d="M6 21h12"/></svg><div><h3>Garden seating</h3><p>In the shade of the lime tree</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2.500-1.800-5.500-2-9-2v14c3.500 0 6.500.2 9 2 2.500-1.800 5.500-2 9-2V4c-3.500 0-6.500.2-9 2zM12 6v14"/></svg><div><h3>Library</h3><p>For adults and children</p></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="8.500" cy="8.500" r=".8"/><circle cx="15.500" cy="8.500" r=".8"/><circle cx="12" cy="12" r=".8"/><circle cx="8.500" cy="15.500" r=".8"/><circle cx="15.500" cy="15.500" r=".8"/></svg><div><h3>Board games</h3><p>For adults and children</p></div></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="piscine">
     <div class="large">
       <h2>In summer, a pool facing the mountains</h2>
