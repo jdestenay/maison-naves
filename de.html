@@ -49,6 +49,10 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 
 .bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--tulipe); color: var(--sapin-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
 .bouton:hover { background: var(--tulipe-vif); }
+.bouton.clair { background: rgba(15,42,45,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.75); }
+.bouton.clair:hover { background: var(--sapin-fonce); }
+.bouton.clair::before { content: ""; display: inline-block; margin-right: .6rem; border: solid transparent; border-width: .4rem 0 .4rem .65rem; border-left-color: var(--tulipe); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
 .ouverture { position: relative; min-height: min(92vh, 52rem); display: flex; align-items: flex-end; background: var(--sapin-fonce); color: var(--blanc); }
@@ -139,6 +143,7 @@ dialog button { font: inherit; font-weight: 600; padding: .6rem 1.1rem; border: 
 dialog button:hover { background: rgba(255,255,255,.12); }
 dialog .fermer { justify-self: end; }
 dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem 1.25rem; text-align: center; }
+dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 / 9)); aspect-ratio: 16 / 9; border: 0; background: #000; }
 @media (max-width: 40rem) { dialog .bas span { order: -1; flex-basis: 100%; } }
 
 @media (min-width: 40rem) {
@@ -218,7 +223,10 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   <div class="large">
     <h1>Ein Haus zwischen See und Bergen</h1>
     <p>Ferienhaus zur Miete in Nâves-Parmelan, 18 Minuten von Annecy: 4 Schlafzimmer für 8 Personen, ein großer, ruhiger Garten mit Pool im Sommer und die Berge direkt vor der Terrasse.</p>
-    <a class="bouton" href="https://airbnb.com/h/naveslacmontagne" data-goatcounter-click="airbnb-de-haut" data-goatcounter-title="Clic vers Airbnb (de, haut de page)">Verfügbarkeit auf Airbnb ansehen</a>
+    <div class="actions">
+      <a class="bouton" href="https://airbnb.com/h/naveslacmontagne" data-goatcounter-click="airbnb-de-haut" data-goatcounter-title="Clic vers Airbnb (de, haut de page)">Verfügbarkeit auf Airbnb ansehen</a>
+      <a class="bouton clair voir-video" href="https://youtu.be/sMzJZMvynDE" data-goatcounter-click="video-de" data-goatcounter-title="Vidéo (de)">Video vom Haus ansehen</a>
+    </div>
   </div>
 </header>
 
@@ -430,6 +438,10 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
   <div class="bas"><button class="avant" type="button">Zurück</button><span></span><button class="apres" type="button">Weiter</button></div>
 </dialog>
 
+<dialog class="video" aria-label="Video vom Haus">
+  <button class="fermer" type="button">Schließen</button>
+</dialog>
+
 <script>
 (function () {
   var boite = document.querySelector('dialog');
@@ -475,6 +487,27 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
       .catch(function () { retour.textContent = form.dataset.echec; })
       .then(function () { bouton.disabled = false; });
   });
+})();
+</script>
+<script>
+// Vidéo : le lecteur YouTube n'est chargé qu'au clic, et retiré à la fermeture
+(function () {
+  var boite = document.querySelector('dialog.video');
+  document.querySelector('.voir-video').addEventListener('click', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var lecteur = document.createElement('iframe');
+    lecteur.title = boite.getAttribute('aria-label');
+    lecteur.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
+    lecteur.allowFullscreen = true;
+    lecteur.referrerPolicy = 'strict-origin-when-cross-origin';
+    lecteur.src = 'https://www.youtube-nocookie.com/embed/sMzJZMvynDE?autoplay=1&rel=0&playsinline=1&hl=de';
+    boite.appendChild(lecteur);
+    boite.showModal();
+  });
+  boite.querySelector('.fermer').addEventListener('click', function () { boite.close(); });
+  boite.addEventListener('click', function (e) { if (e.target === boite) boite.close(); });
+  boite.addEventListener('close', function () { boite.querySelector('iframe').remove(); });
 })();
 </script>
 <script>
