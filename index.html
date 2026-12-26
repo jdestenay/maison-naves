@@ -2,6 +2,26 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<script>
+// Accueil (adresse sans nom de page) : envoie le visiteur vers sa langue, sinon vers l'anglais.
+// index.html, lien du menu « Français », n'est jamais redirigé. Les moteurs de recherche non plus,
+// pour que la page française reste référencée.
+(function () {
+  if (!/\/$/.test(location.pathname) || /bot|crawl|spider|slurp|google|lighthouse/i.test(navigator.userAgent)) return;
+  var dispo = ['fr', 'en', 'de', 'nl', 'es'];
+  var choix = null;
+  try { choix = localStorage.getItem('langue'); } catch (e) {}
+  var voulues = [choix].concat(navigator.languages || [navigator.language]);
+  var langue = 'en';
+  for (var i = 0; i < voulues.length; i++) {
+    var code = (voulues[i] || '').slice(0, 2).toLowerCase();
+    if (dispo.indexOf(code) !== -1) { langue = code; break; }
+  }
+  if (langue === 'fr') return;
+  try { sessionStorage.setItem('origine', document.referrer); } catch (e) {}
+  location.replace(langue + '.html' + location.search + location.hash);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maison avec piscine près d'Annecy, 8 personnes | Nâves-Parmelan</title>
 <meta name="description" content="Maison de vacances à louer à 18 minutes d'Annecy : 4 chambres, 8 personnes, piscine l'été, grand jardin, cheminée et vue sur les montagnes. Réservation sur Airbnb.">
@@ -17,6 +37,7 @@
 <link rel="alternate" hreflang="en" href="https://maison.destenay.eu/en.html">
 <link rel="alternate" hreflang="de" href="https://maison.destenay.eu/de.html">
 <link rel="alternate" hreflang="nl" href="https://maison.destenay.eu/nl.html">
+<link rel="alternate" hreflang="es" href="https://maison.destenay.eu/es.html">
 <link rel="alternate" hreflang="x-default" href="https://maison.destenay.eu/en.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b3f'/%3E%3Cpath d='M4 25 13 10l5 8 3-4 7 11z' fill='%23f2c230'/%3E%3C/svg%3E">
 <style>
@@ -211,6 +232,7 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
     <a href="en.html" lang="en" hreflang="en">English</a>
     <a href="de.html" lang="de" hreflang="de">Deutsch</a>
     <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
+    <a href="es.html" lang="es" hreflang="es">Español</a>
     </nav>
   </details>
   <img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="100vw" width="1800" height="1012" fetchpriority="high" alt="Petit déjeuner servi sur la table en bois de la terrasse, face au jardin et aux montagnes">
@@ -474,6 +496,21 @@ dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-ite
       .catch(function () { retour.textContent = form.dataset.echec; })
       .then(function () { bouton.disabled = false; });
   });
+})();
+</script>
+<script>
+(function () {
+  document.querySelectorAll('.langues a').forEach(function (lien) {
+    lien.addEventListener('click', function () {
+      try { localStorage.setItem('langue', lien.hreflang); } catch (e) {}
+    });
+  });
+  // Site d'origine du visiteur, conservé après la redirection de langue (statistiques)
+  try {
+    var origine = sessionStorage.getItem('origine');
+    sessionStorage.removeItem('origine');
+    if (origine) window.goatcounter = { referrer: origine };
+  } catch (e) {}
 })();
 </script>
 <script data-goatcounter="https://maison-naves.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
