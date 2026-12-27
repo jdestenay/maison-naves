@@ -8,7 +8,7 @@
 // pour que la page française reste référencée.
 (function () {
   if (!/\/$/.test(location.pathname) || /bot|crawl|spider|slurp|google|lighthouse/i.test(navigator.userAgent)) return;
-  var dispo = ['fr', 'en', 'de', 'nl', 'es'];
+  var dispo = ['fr', 'en', 'de', 'nl', 'es', 'pt'];
   var choix = null;
   try { choix = localStorage.getItem('langue'); } catch (e) {}
   var voulues = [choix].concat(navigator.languages || [navigator.language]);
@@ -38,6 +38,7 @@
 <link rel="alternate" hreflang="de" href="https://maison-naves.destenay.eu/de.html">
 <link rel="alternate" hreflang="nl" href="https://maison-naves.destenay.eu/nl.html">
 <link rel="alternate" hreflang="es" href="https://maison-naves.destenay.eu/es.html">
+<link rel="alternate" hreflang="pt" href="https://maison-naves.destenay.eu/pt.html">
 <link rel="alternate" hreflang="x-default" href="https://maison-naves.destenay.eu/en.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b3f'/%3E%3Cpath d='M4 25 13 10l5 8 3-4 7 11z' fill='%23f2c230'/%3E%3C/svg%3E">
 <style>
@@ -268,6 +269,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <a href="de.html" lang="de" hreflang="de">Deutsch</a>
     <a href="nl.html" lang="nl" hreflang="nl">Nederlands</a>
     <a href="es.html" lang="es" hreflang="es">Español</a>
+    <a href="pt.html" lang="pt" hreflang="pt">Português</a>
     </nav>
   </details>
   <img src="images/terrasse.jpg" srcset="images/terrasse-800.jpg 800w, images/terrasse.jpg 1800w" sizes="100vw" width="1800" height="1012" fetchpriority="high" alt="Petit déjeuner servi sur la table en bois de la terrasse, face au jardin et aux montagnes">
