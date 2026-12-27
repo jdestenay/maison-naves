@@ -133,6 +133,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--sapin-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -210,6 +218,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     "@type": "Accommodation",
     "additionalType": "EntirePlace",
     "numberOfBedrooms": 4,
+    "numberOfBathroomsTotal": 2,
     "occupancy": { "@type": "QuantitativeValue", "maxValue": 8 },
     "floorSize": { "@type": "QuantitativeValue", "value": 175, "unitCode": "MTK" },
     "amenityFeature": [
@@ -218,7 +227,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       { "@type": "LocationFeatureSpecification", "name": "Chimenea", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Wifi por fibra óptica", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "4 plazas de aparcamiento", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Ping-pong", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Ping-pong", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barbacoa", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Lavadora", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Lavavajillas", "value": true }
     ]
   }
 }
@@ -440,6 +452,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>A tener en cuenta</h3>
           <ul><li>No se admiten mascotas</li><li>Casa para no fumadores</li><li>No se permiten fiestas</li><li>Sin punto de recarga para coches eléctricos</li><li>Jardín sin vallar</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Preguntas frecuentes</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>¿Dónde está la casa?</h3></summary>
+          <p>En Nâves-Parmelan, en Alta Saboya, en los Alpes franceses, a 18 minutos en coche de Annecy y a 13 minutos del lago. Está en un lugar tranquilo, al final de una calle sin salida.</p>
+        </details>
+        <details>
+          <summary><h3>¿Cuántas personas pueden alojarse?</h3></summary>
+          <p>Hasta 8 personas, en 4 dormitorios con 5 camas: 2 camas de 160 cm, 1 cama de 140 cm y 2 camas individuales. Hay 2 baños y 2 aseos.</p>
+        </details>
+        <details>
+          <summary><h3>¿Cuándo está abierta la piscina?</h3></summary>
+          <p>De julio a principios de septiembre. Es una piscina desmontable de 4,57 m, instalada en el jardín. La escalera se puede retirar.</p>
+        </details>
+        <details>
+          <summary><h3>¿A qué distancia están las pistas de esquí?</h3></summary>
+          <p>La Clusaz y Le Grand-Bornand están a 30-35 minutos en coche para el esquí alpino. La meseta de Glières está a 35 minutos para el esquí de fondo y las raquetas de nieve.</p>
+        </details>
+        <details>
+          <summary><h3>¿Se incluyen las sábanas y las toallas?</h3></summary>
+          <p>Sí. Las camas están hechas a su llegada y las toallas están incluidas.</p>
+        </details>
+        <details>
+          <summary><h3>¿Se admiten mascotas?</h3></summary>
+          <p>No, no se admiten mascotas. El jardín no está vallado.</p>
+        </details>
+        <details>
+          <summary><h3>¿Cómo se reserva y dónde se ven los precios?</h3></summary>
+          <p>La casa se alquila por semanas. Los precios, que dependen de las fechas, y la disponibilidad están en Airbnb, donde se hace la reserva.</p>
+        </details>
       </div>
     </div>
   </section>

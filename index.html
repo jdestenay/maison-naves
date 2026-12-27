@@ -154,6 +154,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--sapin-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -231,6 +239,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     "@type": "Accommodation",
     "additionalType": "EntirePlace",
     "numberOfBedrooms": 4,
+    "numberOfBathroomsTotal": 2,
     "occupancy": { "@type": "QuantitativeValue", "maxValue": 8 },
     "floorSize": { "@type": "QuantitativeValue", "value": 175, "unitCode": "MTK" },
     "amenityFeature": [
@@ -239,7 +248,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       { "@type": "LocationFeatureSpecification", "name": "Cheminée", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Wifi par la fibre", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "4 places de parking", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Ping-pong", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Ping-pong", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Lave-linge", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Lave-vaisselle", "value": true }
     ]
   }
 }
@@ -461,6 +473,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>À noter</h3>
           <ul><li>Animaux non admis</li><li>Maison non-fumeur</li><li>Pas de fêtes</li><li>Pas de recharge pour voiture électrique</li><li>Jardin non clos</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Questions fréquentes</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Où se trouve la maison ?</h3></summary>
+          <p>À Nâves-Parmelan, en Haute-Savoie, à 18 minutes d'Annecy et 13 minutes du lac en voiture. Elle est au calme, au bout d'une voie sans issue.</p>
+        </details>
+        <details>
+          <summary><h3>Combien de personnes peut-on loger ?</h3></summary>
+          <p>Jusqu'à 8 personnes, dans 4 chambres avec 5 lits : 2 lits de 160, 1 lit de 140 et 2 lits simples. Il y a 2 salles de bain et 2 WC.</p>
+        </details>
+        <details>
+          <summary><h3>Quand la piscine est-elle ouverte ?</h3></summary>
+          <p>De juillet à début septembre. C'est une piscine hors sol de 4,57 m, installée dans le jardin. Son échelle s'enlève.</p>
+        </details>
+        <details>
+          <summary><h3>À quelle distance sont les pistes de ski ?</h3></summary>
+          <p>La Clusaz et Le Grand-Bornand sont à 30 à 35 minutes en voiture pour le ski alpin. Le plateau des Glières est à 35 minutes pour le ski de fond et les raquettes.</p>
+        </details>
+        <details>
+          <summary><h3>Les draps et les serviettes sont-ils fournis ?</h3></summary>
+          <p>Oui. Les lits sont faits à votre arrivée et les serviettes de toilette sont fournies.</p>
+        </details>
+        <details>
+          <summary><h3>Les animaux sont-ils acceptés ?</h3></summary>
+          <p>Non, les animaux ne sont pas admis. Le jardin n'est pas clos.</p>
+        </details>
+        <details>
+          <summary><h3>Comment réserver et où voir les prix ?</h3></summary>
+          <p>La maison se loue à la semaine. Les prix, qui dépendent des dates, et les disponibilités sont sur Airbnb, où se fait la réservation.</p>
+        </details>
       </div>
     </div>
   </section>

@@ -133,6 +133,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--sapin-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -210,6 +218,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     "@type": "Accommodation",
     "additionalType": "EntirePlace",
     "numberOfBedrooms": 4,
+    "numberOfBathroomsTotal": 2,
     "occupancy": { "@type": "QuantitativeValue", "maxValue": 8 },
     "floorSize": { "@type": "QuantitativeValue", "value": 175, "unitCode": "MTK" },
     "amenityFeature": [
@@ -218,7 +227,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       { "@type": "LocationFeatureSpecification", "name": "Open fire", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Fibre Wi-Fi", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "4 parking spaces", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Table tennis", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Table tennis", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Washing machine", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Dishwasher", "value": true }
     ]
   }
 }
@@ -440,6 +452,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>Please note</h3>
           <ul><li>No pets</li><li>No smoking indoors</li><li>No parties</li><li>No electric car charging</li><li>Garden is not fenced</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Frequently asked questions</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Where is the house?</h3></summary>
+          <p>In Nâves-Parmelan, in Haute-Savoie in the French Alps, 18 minutes' drive from Annecy and 13 minutes from the lake. It is in a quiet spot at the end of a no-through road.</p>
+        </details>
+        <details>
+          <summary><h3>How many people does it sleep?</h3></summary>
+          <p>Up to 8 people, in 4 bedrooms with 5 beds: two 160 cm beds, one 140 cm bed and two single beds. There are 2 bathrooms and 2 toilets.</p>
+        </details>
+        <details>
+          <summary><h3>When is the pool open?</h3></summary>
+          <p>From July to early September. It is a 4.57 m above-ground pool, set up in the garden. The ladder can be removed.</p>
+        </details>
+        <details>
+          <summary><h3>How far are the ski slopes?</h3></summary>
+          <p>La Clusaz and Le Grand-Bornand are 30 to 35 minutes' drive away for downhill skiing. The Plateau des Glières is 35 minutes away for cross-country skiing and snowshoeing.</p>
+        </details>
+        <details>
+          <summary><h3>Are bed linen and towels provided?</h3></summary>
+          <p>Yes. Beds are made up for your arrival and towels are provided.</p>
+        </details>
+        <details>
+          <summary><h3>Are pets allowed?</h3></summary>
+          <p>No, pets are not allowed. The garden is not fenced.</p>
+        </details>
+        <details>
+          <summary><h3>How do I book, and where can I see prices?</h3></summary>
+          <p>The house is rented by the week. Prices, which depend on the dates, and availability are on Airbnb, where bookings are made.</p>
+        </details>
       </div>
     </div>
   </section>

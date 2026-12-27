@@ -133,6 +133,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--sapin-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -210,6 +218,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     "@type": "Accommodation",
     "additionalType": "EntirePlace",
     "numberOfBedrooms": 4,
+    "numberOfBathroomsTotal": 2,
     "occupancy": { "@type": "QuantitativeValue", "maxValue": 8 },
     "floorSize": { "@type": "QuantitativeValue", "value": 175, "unitCode": "MTK" },
     "amenityFeature": [
@@ -218,7 +227,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       { "@type": "LocationFeatureSpecification", "name": "Kamin", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "WLAN über Glasfaser", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "4 Parkplätze", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Tischtennis", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Tischtennis", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Grill", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Waschmaschine", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Geschirrspüler", "value": true }
     ]
   }
 }
@@ -440,6 +452,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>Bitte beachten</h3>
           <ul><li>Keine Haustiere</li><li>Rauchen im Haus nicht gestattet</li><li>Keine Partys</li><li>Keine Lademöglichkeit für Elektroautos</li><li>Garten nicht eingezäunt</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Häufige Fragen</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Wo liegt das Haus?</h3></summary>
+          <p>In Nâves-Parmelan in der Haute-Savoie, in den französischen Alpen, 18 Autominuten von Annecy und 13 Autominuten vom See entfernt. Es liegt ruhig am Ende einer Sackgasse.</p>
+        </details>
+        <details>
+          <summary><h3>Für wie viele Personen ist Platz?</h3></summary>
+          <p>Für bis zu 8 Personen in 4 Schlafzimmern mit 5 Betten: 2 Betten mit 160 cm, 1 Bett mit 140 cm und 2 Einzelbetten. Es gibt 2 Bäder und 2 WCs.</p>
+        </details>
+        <details>
+          <summary><h3>Wann ist der Pool geöffnet?</h3></summary>
+          <p>Von Juli bis Anfang September. Es ist ein Aufstellpool mit 4,57 m Durchmesser im Garten. Die Leiter lässt sich abnehmen.</p>
+        </details>
+        <details>
+          <summary><h3>Wie weit ist es zu den Skipisten?</h3></summary>
+          <p>La Clusaz und Le Grand-Bornand sind für Alpinski 30 bis 35 Autominuten entfernt. Zum Plateau des Glières, für Langlauf und Schneeschuhwandern, sind es 35 Minuten.</p>
+        </details>
+        <details>
+          <summary><h3>Sind Bettwäsche und Handtücher inklusive?</h3></summary>
+          <p>Ja. Bei Ihrer Ankunft sind die Betten bezogen, und Handtücher werden gestellt.</p>
+        </details>
+        <details>
+          <summary><h3>Sind Haustiere erlaubt?</h3></summary>
+          <p>Nein, Haustiere sind nicht erlaubt. Der Garten ist nicht eingezäunt.</p>
+        </details>
+        <details>
+          <summary><h3>Wie kann ich buchen, und wo finde ich die Preise?</h3></summary>
+          <p>Das Haus wird wochenweise vermietet. Die Preise, die vom Reisezeitraum abhängen, und die Verfügbarkeit finden Sie auf Airbnb, wo auch gebucht wird.</p>
+        </details>
       </div>
     </div>
   </section>

@@ -133,6 +133,14 @@ figcaption h3 { margin-bottom: .15rem; }
 .colonnes li { margin-bottom: .35rem; }
 .colonnes li::marker { color: var(--brume); }
 
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
 /* Réservation */
 .reserver { background: var(--sapin-fonce); color: var(--blanc); }
 .reserver h2 { color: var(--blanc); max-width: 20ch; }
@@ -210,6 +218,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     "@type": "Accommodation",
     "additionalType": "EntirePlace",
     "numberOfBedrooms": 4,
+    "numberOfBathroomsTotal": 2,
     "occupancy": { "@type": "QuantitativeValue", "maxValue": 8 },
     "floorSize": { "@type": "QuantitativeValue", "value": 175, "unitCode": "MTK" },
     "amenityFeature": [
@@ -218,7 +227,10 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
       { "@type": "LocationFeatureSpecification", "name": "Open haard", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Wifi via glasvezel", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "4 parkeerplaatsen", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Tafeltennis", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Tafeltennis", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Barbecue", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Wasmachine", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Vaatwasser", "value": true }
     ]
   }
 }
@@ -440,6 +452,42 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
           <h3>Let op</h3>
           <ul><li>Geen huisdieren</li><li>Niet roken in huis</li><li>Geen feesten</li><li>Geen laadpunt voor elektrische auto's</li><li>Tuin niet omheind</li></ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="large">
+      <h2>Veelgestelde vragen</h2>
+      <div class="reponses">
+        <details>
+          <summary><h3>Waar ligt het huis?</h3></summary>
+          <p>In Nâves-Parmelan, in de Haute-Savoie in de Franse Alpen, op 18 minuten rijden van Annecy en 13 minuten van het meer. Het ligt rustig aan het einde van een doodlopende weg.</p>
+        </details>
+        <details>
+          <summary><h3>Voor hoeveel personen is er plaats?</h3></summary>
+          <p>Voor maximaal 8 personen, in 4 slaapkamers met 5 bedden: 2 bedden van 160 cm, 1 bed van 140 cm en 2 eenpersoonsbedden. Er zijn 2 badkamers en 2 wc's.</p>
+        </details>
+        <details>
+          <summary><h3>Wanneer is het zwembad open?</h3></summary>
+          <p>Van juli tot begin september. Het is een opzetzwembad met een doorsnede van 4,57 m, in de tuin. De ladder kan worden weggehaald.</p>
+        </details>
+        <details>
+          <summary><h3>Hoe ver is het naar de skipistes?</h3></summary>
+          <p>La Clusaz en Le Grand-Bornand liggen op 30 tot 35 minuten rijden, voor alpineskiën. Het Plateau des Glières ligt op 35 minuten, voor langlaufen en sneeuwschoenwandelen.</p>
+        </details>
+        <details>
+          <summary><h3>Zijn beddengoed en handdoeken inbegrepen?</h3></summary>
+          <p>Ja. Bij aankomst zijn de bedden opgemaakt en liggen er handdoeken klaar.</p>
+        </details>
+        <details>
+          <summary><h3>Zijn huisdieren toegestaan?</h3></summary>
+          <p>Nee, huisdieren zijn niet toegestaan. De tuin is niet omheind.</p>
+        </details>
+        <details>
+          <summary><h3>Hoe kan ik boeken en waar vind ik de prijzen?</h3></summary>
+          <p>Het huis wordt per week verhuurd. De prijzen, die van de data afhangen, en de beschikbaarheid staan op Airbnb, waar ook wordt geboekt.</p>
+        </details>
       </div>
     </div>
   </section>
