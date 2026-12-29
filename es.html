@@ -67,6 +67,8 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .langues summary::-webkit-details-marker { display: none; }
 .langues summary::after { content: ""; width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.12rem) rotate(45deg); }
 .langues summary:hover, .langues[open] summary { background: var(--sapin-fonce); }
+.avis { position: absolute; z-index: 2; top: 1rem; left: var(--marge); display: flex; align-items: center; min-height: 2.75rem; padding-inline: 1rem; border-radius: .5rem; background: rgba(15,42,45,.6); font-size: .95rem; font-weight: 600; text-decoration: none; }
+.avis:hover { background: var(--sapin-fonce); }
 .langues nav { position: absolute; right: 0; margin-top: .35rem; padding: .35rem; border-radius: .5rem; background: var(--sapin-fonce); }
 .langues a { display: block; padding: .55rem 1rem; border-radius: .35rem; text-decoration: none; }
 .langues a:hover { background: rgba(255,255,255,.12); }
@@ -240,6 +242,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 <body>
 
 <header class="ouverture">
+  <a class="avis" href="https://www.airbnb.com/rooms/50916824/reviews" data-goatcounter-click="avis-es-menu" data-goatcounter-title="Clic vers les avis Airbnb (es, menu)">Evaluaciones de Airbnb</a>
   <details class="langues">
     <summary aria-label="Idioma: ES">ES</summary>
     <nav aria-label="Idioma">
@@ -264,7 +267,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 
 <div class="reperes">
   <ul class="large">
-    <li><strong>4,97 / 5</strong> en Airbnb (39 evaluaciones, diciembre de 2026)</li>
+    <li><strong>4,97 / 5</strong> en Airbnb (39 evaluaciones, diciembre de 2026) <a href="https://www.airbnb.com/rooms/50916824/reviews" data-goatcounter-click="avis-es-note" data-goatcounter-title="Clic vers les avis Airbnb (es, note)">Leer las evaluaciones</a></li>
     <li><strong>3 estrellas</strong>, clasificación oficial francesa de alojamiento turístico</li>
     <li><strong>175 m²</strong> en un terreno de 2600 m²</li>
   </ul>
