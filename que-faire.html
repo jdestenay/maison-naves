@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Que faire dans la région d'Annecy ? Balades, lac et visites</title>
+<meta name="description" content="Que faire près d'Annecy : randonnées, lac, plages, châteaux, Chamonix, Genève. Les idées de sorties autour de la maison de Nâves-Parmelan.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Que faire dans la région d'Annecy ?">
+<meta property="og:description" content="Que faire près d'Annecy : randonnées, lac, plages, châteaux, Chamonix, Genève. Les idées de sorties autour de la maison de Nâves-Parmelan.">
+<meta property="og:image" content="https://maison-naves.destenay.eu/images/lac-hauteurs.jpg">
+<meta property="og:url" content="https://maison-naves.destenay.eu/que-faire.html">
+<link rel="canonical" href="https://maison-naves.destenay.eu/que-faire.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b3f'/%3E%3Cpath d='M4 25 13 10l5 8 3-4 7 11z' fill='%23f2c230'/%3E%3C/svg%3E">
+<style>
+:root {
+  --sapin: #173b3f;
+  --sapin-fonce: #0f2a2d;
+  --tulipe: #f2c230;
+  --tulipe-vif: #ffd350;
+  --neige: #f5f8f8;
+  --blanc: #ffffff;
+  --encre: #1b2a2c;
+  --brume: #55686b;
+  --trait: #d3dedf;
+  --marge: clamp(1.25rem, 5vw, 4.5rem);
+  --police: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--neige); color: var(--encre); font: 400 1.0625rem/1.65 var(--police); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+h1, h2 { font-weight: 700; letter-spacing: -.022em; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.75rem); color: var(--sapin); }
+h3 { font-size: 1.15rem; line-height: 1.3; color: var(--sapin); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--tulipe); outline-offset: 3px; }
+.large { max-width: 78rem; margin-inline: auto; padding-inline: var(--marge); }
+section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.chapo { max-width: 38rem; margin-top: 1rem; color: var(--brume); }
+
+.bouton { display: inline-block; padding: .85rem 1.5rem; border-radius: .5rem; background: var(--tulipe); color: var(--sapin-fonce); font-weight: 700; line-height: 1.3; text-decoration: none; transition: background .15s; }
+.bouton:hover { background: var(--tulipe-vif); }
+.bouton.clair { background: rgba(15,42,45,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.75); }
+.bouton.clair:hover { background: var(--sapin-fonce); }
+.bouton.clair::before { content: ""; display: inline-block; margin-right: .6rem; border: solid transparent; border-width: .4rem 0 .4rem .65rem; border-left-color: var(--tulipe); }
+.bouton.sans-fleche::before { display: none; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
+
+/* Ouverture */
+.ouverture { position: relative; min-height: min(92vh, 52rem); display: flex; align-items: flex-end; background: var(--sapin-fonce); color: var(--blanc); }
+.ouverture > img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 45% 40%; }
+.ouverture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,30,33,.9) 0%, rgba(10,30,33,.6) 38%, rgba(10,30,33,0) 72%); }
+.ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
+.ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
+.ouverture p { max-width: 35rem; margin: 1.1rem 0 1.75rem; font-size: 1.15rem; line-height: 1.5; }
+.langues { position: absolute; z-index: 2; top: 1rem; right: var(--marge); font-size: .95rem; font-weight: 600; }
+.langues summary { display: flex; align-items: center; justify-content: center; gap: .4rem; min-width: 3.75rem; min-height: 2.75rem; margin-left: auto; width: fit-content; border-radius: .5rem; background: rgba(15,42,45,.6); cursor: pointer; list-style: none; }
+.langues summary::-webkit-details-marker { display: none; }
+.langues summary::after { content: ""; width: .4rem; height: .4rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.12rem) rotate(45deg); }
+.langues summary:hover, .langues[open] summary { background: var(--sapin-fonce); }
+.avis { position: absolute; z-index: 2; top: 1rem; left: var(--marge); display: flex; align-items: center; min-height: 2.75rem; padding-inline: 1rem; border-radius: .5rem; background: rgba(15,42,45,.6); font-size: .95rem; font-weight: 600; text-decoration: none; }
+.avis:hover { background: var(--sapin-fonce); }
+.langues nav { position: absolute; right: 0; margin-top: .35rem; padding: .35rem; border-radius: .5rem; background: var(--sapin-fonce); }
+.langues a { display: block; padding: .55rem 1rem; border-radius: .35rem; text-decoration: none; }
+.langues a:hover { background: rgba(255,255,255,.12); }
+.langues a[aria-current] { color: var(--tulipe); }
+
+/* Repères */
+.reperes { background: var(--sapin); color: var(--blanc); }
+.reperes ul { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1.25rem; list-style: none; }
+.reperes strong { color: var(--tulipe); }
+
+/* Points forts */
+.atouts { padding-block: clamp(2.75rem, 6vw, 4.5rem); }
+.atouts ul { display: grid; margin: 0; padding: 0; list-style: none; }
+.atouts li { display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; align-items: start; }
+.atouts svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.atouts p { color: var(--brume); line-height: 1.45; }
+.atouts .vedettes { gap: 1rem; margin-block: 2rem 2.25rem; }
+.vedettes li { padding: 1.4rem; border-radius: .5rem; background: var(--sapin); color: var(--blanc); }
+.vedettes svg { width: 3.25rem; height: 3.25rem; padding: .6rem; border-radius: .5rem; background: var(--tulipe); color: var(--sapin-fonce); }
+.vedettes h3 { color: var(--blanc); font-size: 1.35rem; }
+.vedettes p { margin-top: .25rem; color: #d5e3e4; }
+.details { gap: 1.4rem 1.75rem; }
+.details svg { width: 1.9rem; height: 1.9rem; color: var(--sapin); }
+.details h3 { font-size: 1.0625rem; }
+.details p { font-size: .98rem; }
+@media (min-width: 40rem) { .details { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 60rem) { .vedettes { grid-template-columns: repeat(3, 1fr); } .details { grid-template-columns: repeat(4, 1fr); } }
+
+/* Présentation */
+.duo { display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.duo p + p { margin-top: 1rem; }
+.duo .texte p:first-of-type { margin-top: 1.25rem; }
+
+/* Photos */
+.photo { display: block; width: 100%; padding: 0; border: 0; border-radius: .5rem; overflow: hidden; background: var(--trait); cursor: zoom-in; }
+.photo img { aspect-ratio: 16 / 10; object-fit: cover; }
+.grille { display: grid; gap: 2rem 1.5rem; margin-top: 2.5rem; }
+figcaption { margin-top: .75rem; color: var(--brume); font-size: 1rem; line-height: 1.5; }
+figcaption h3 { margin-bottom: .15rem; }
+
+.chambres, .piscine { background: var(--blanc); }
+
+/* Piscine */
+.bassin { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+.bassin .photo:first-child { grid-column: 1 / -1; }
+
+/* Saisons */
+.saisons { background: var(--sapin); color: var(--blanc); }
+.saisons h2, .saisons h3 { color: var(--blanc); }
+.saisons h3 { font-size: 1.5rem; margin: 1.25rem 0 .4rem; }
+.saisons p { color: #d5e3e4; }
+.saisons .grille { gap: 2.5rem; }
+
+/* Distances */
+.trajets { margin-top: 1.5rem; border-top: 1px solid var(--trait); }
+.trajets div { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; padding: .7rem 0; border-bottom: 1px solid var(--trait); }
+.trajets dd { font-weight: 700; color: var(--sapin); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.trajets small { display: block; color: var(--brume); font-size: .95rem; line-height: 1.4; }
+.trio { display: grid; gap: 1.5rem; margin-top: 3rem; }
+
+/* Pratique */
+.pratique { background: var(--blanc); }
+.colonnes { display: grid; gap: 2.25rem; margin-top: 2.5rem; }
+.colonnes ul { display: grid; gap: .8rem; margin-top: 1rem; padding: 0; list-style: none; }
+.colonnes li { display: grid; grid-template-columns: auto 1fr; gap: .75rem; line-height: 1.4; }
+.colonnes svg { width: 1.95rem; height: 1.95rem; margin-top: -.22rem; padding: .35rem; border-radius: .5rem; background: var(--c); fill: none; stroke: #fff; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Questions */
+.reponses { max-width: 46rem; margin-top: 2rem; border-top: 1px solid var(--trait); }
+.reponses details { border-bottom: 1px solid var(--trait); }
+.reponses summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1rem 0; cursor: pointer; list-style: none; }
+.reponses summary::-webkit-details-marker { display: none; }
+.reponses summary::after { content: ""; flex: none; width: .55rem; height: .55rem; margin-right: .3rem; border: solid var(--brume); border-width: 0 2px 2px 0; transform: translateY(-.15rem) rotate(45deg); }
+.reponses details[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.reponses p { padding-bottom: 1.15rem; }
+/* Réservation */
+.reserver { background: var(--sapin-fonce); color: var(--blanc); }
+.reserver h2 { color: var(--blanc); max-width: 20ch; }
+.reserver p { max-width: 36rem; margin: 1rem 0 1.75rem; color: #d5e3e4; }
+.question { max-width: 36rem; margin-top: 1.5rem; }
+.question summary { display: inline-block; padding: .5rem 0; font-weight: 600; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; list-style: none; }
+.question summary::-webkit-details-marker { display: none; }
+.question summary:hover { color: var(--tulipe); }
+.question form { display: grid; gap: 1.1rem; margin-top: 1rem; }
+.question form[hidden] { display: none; }
+.question label { display: grid; gap: .35rem; font-weight: 600; }
+.question input, .question textarea { width: 100%; padding: .75rem .9rem; border: 1px solid var(--trait); border-radius: .5rem; background: var(--blanc); color: var(--encre); font: inherit; font-weight: 400; }
+.question textarea { resize: vertical; }
+.question button { justify-self: start; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.question button:disabled { opacity: .6; cursor: default; }
+.question small { color: #b4c8ca; font-size: .9rem; line-height: 1.5; }
+.question .retour { margin: 1rem 0 0; color: var(--blanc); font-weight: 600; }
+footer { background: var(--sapin-fonce); color: #b4c8ca; font-size: .95rem; }
+footer .large { padding-block: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); }
+
+/* Agrandissement */
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 1rem; border: 0; background: #081618; color: var(--blanc); }
+dialog[open] { display: grid; grid-template-rows: auto 1fr auto; justify-items: center; gap: .75rem; }
+dialog img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+dialog button { font: inherit; font-weight: 600; padding: .6rem 1.1rem; border: 1px solid rgba(255,255,255,.45); border-radius: .5rem; background: transparent; color: inherit; cursor: pointer; }
+dialog button:hover { background: rgba(255,255,255,.12); }
+dialog .fermer { justify-self: end; }
+dialog .bas { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .75rem 1.25rem; text-align: center; }
+dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 / 9)); aspect-ratio: 16 / 9; border: 0; background: #000; }
+@media (max-width: 40rem) { dialog .bas span { order: -1; flex-basis: 100%; } }
+
+@media (min-width: 40rem) {
+  .grille, .trio { grid-template-columns: 1fr 1fr; }
+  .colonnes { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 60rem) {
+  .duo { grid-template-columns: 5fr 7fr; }
+  .duo.inverse { grid-template-columns: 7fr 5fr; }
+  .pieces { grid-template-columns: repeat(3, 1fr); }
+  .bassin { grid-template-columns: 2fr 1fr; }
+  .bassin .photo:first-child { position: relative; grid-column: 1; grid-row: span 2; }
+  .bassin .photo:first-child img { position: absolute; inset: 0; height: 100%; }
+  .trio { grid-template-columns: repeat(3, 1fr); }
+  .colonnes { grid-template-columns: repeat(4, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bouton { transition: none; } }
+
+/* Page « Que faire dans la région » */
+.ouverture.courte { min-height: min(62vh, 34rem); }
+.ouverture.courte h1 { font-size: clamp(2.2rem, 5.4vw, 4rem); }
+.ouverture.courte p { margin-bottom: 0; }
+.sommaire a { color: inherit; font-weight: 600; text-underline-offset: .25em; }
+.sommaire a:hover { color: var(--tulipe); }
+.blanche { background: var(--blanc); }
+.credits { padding-block: 1.5rem; color: var(--brume); font-size: .95rem; }
+.credits summary { cursor: pointer; font-weight: 600; }
+.credits ul { margin-top: .75rem; padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+
+<header class="ouverture courte">
+  <a class="avis" href="index.html">← La maison</a>
+  <img src="images/lac-hauteurs.jpg" srcset="images/lac-hauteurs-800.jpg 800w, images/lac-hauteurs.jpg 1800w" sizes="100vw" width="1800" height="1012" fetchpriority="high" alt="Le lac d'Annecy vu depuis les hauteurs">
+  <div class="large">
+    <h1>Que faire dans la région ?</h1>
+    <p>Nos idées de balades, de baignades et de visites autour de la maison, du lac d'Annecy jusqu'au Mont-Blanc.</p>
+  </div>
+</header>
+
+<nav class="reperes sommaire" aria-label="Sur cette page">
+  <ul class="large">
+    <li><a href="#randonnees">Randonnées et balades</a></li>
+    <li><a href="#lac">Le lac</a></li>
+    <li><a href="#visites">Les visites</a></li>
+    <li><a href="#plus-loin">Un peu plus loin</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section id="randonnees">
+    <div class="large">
+      <h2>Randonnées et balades</h2>
+      <div class="grille">
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Parapente_%40_Aire_de_d%C3%A9collage_%40_Col_de_la_Forclaz_%2851221960136%29.jpg/960px-Parapente_%40_Aire_de_d%C3%A9collage_%40_Col_de_la_Forclaz_%2851221960136%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Parapente_%40_Aire_de_d%C3%A9collage_%40_Col_de_la_Forclaz_%2851221960136%29.jpg/1920px-Parapente_%40_Aire_de_d%C3%A9collage_%40_Col_de_la_Forclaz_%2851221960136%29.jpg" width="960" height="640" loading="lazy" alt="Parapentiste gonflant sa voile sur l&#x27;aire de décollage du col de la Forclaz, face aux montagnes"></button>
+          <figcaption><h3>Le col de la Forclaz</h3>Au-dessus du lac, on regarde les parapentes s'élancer.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Vaches_au_sommet_du_Semnoz_et_Mont-Blanc_%28septembre_2020%29.JPG/960px-Vaches_au_sommet_du_Semnoz_et_Mont-Blanc_%28septembre_2020%29.JPG" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Vaches_au_sommet_du_Semnoz_et_Mont-Blanc_%28septembre_2020%29.JPG/1920px-Vaches_au_sommet_du_Semnoz_et_Mont-Blanc_%28septembre_2020%29.JPG" width="960" height="718" loading="lazy" alt="Vaches dans les alpages au sommet du Semnoz, avec le Mont-Blanc enneigé au fond"></button>
+          <figcaption><h3>Le sommet du Semnoz</h3>Une balade sur les alpages, avec vue sur le Mont-Blanc.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Refuge_Camille_Dunant_%40_Hike_to_Parmelan_%2848505071487%29.jpg/960px-Refuge_Camille_Dunant_%40_Hike_to_Parmelan_%2848505071487%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Refuge_Camille_Dunant_%40_Hike_to_Parmelan_%2848505071487%29.jpg/1920px-Refuge_Camille_Dunant_%40_Hike_to_Parmelan_%2848505071487%29.jpg" width="960" height="640" loading="lazy" alt="Le refuge du Parmelan posé sur les rochers du sommet"></button>
+          <figcaption><h3>Le sommet du Parmelan</h3>L'une des plus belles vues de la région. On peut manger au refuge, ouvert en général de fin mai à fin septembre.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Cascade_du_Pas_du_Roc_%40_Thorens-Gli%C3%A8res_%2851175981231%29.jpg/960px-Cascade_du_Pas_du_Roc_%40_Thorens-Gli%C3%A8res_%2851175981231%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Cascade_du_Pas_du_Roc_%40_Thorens-Gli%C3%A8res_%2851175981231%29.jpg/1920px-Cascade_du_Pas_du_Roc_%40_Thorens-Gli%C3%A8res_%2851175981231%29.jpg" width="960" height="720" loading="lazy" alt="La cascade du Pas du Roc, dans les falaises de Thorens-Glières"></button>
+          <figcaption><h3>Le Pas du Roc</h3>Un sentier taillé dans la falaise, avec passerelles et belvédère, près de Thorens-Glières. Équipé, mais impressionnant si on craint le vide.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="lac" class="blanche">
+    <div class="large">
+      <h2>Le lac</h2>
+      <p class="chapo">Le lac d'Annecy est à 13 minutes de la maison en voiture.</p>
+      <div class="grille pieces">
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cruise_boat_%40_Lake_Annecy_%40_On_the_way_back_to_Annecy_%40_Hike_to_Chalets_de_l%27Eau_Froide_et_Plan_de_France_%2815207477377%29.jpg/960px-Cruise_boat_%40_Lake_Annecy_%40_On_the_way_back_to_Annecy_%40_Hike_to_Chalets_de_l%27Eau_Froide_et_Plan_de_France_%2815207477377%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cruise_boat_%40_Lake_Annecy_%40_On_the_way_back_to_Annecy_%40_Hike_to_Chalets_de_l%27Eau_Froide_et_Plan_de_France_%2815207477377%29.jpg/1920px-Cruise_boat_%40_Lake_Annecy_%40_On_the_way_back_to_Annecy_%40_Hike_to_Chalets_de_l%27Eau_Froide_et_Plan_de_France_%2815207477377%29.jpg" width="960" height="1280" loading="lazy" style="object-position:50% 88%" alt="Bateau de croisière sur le lac d&#x27;Annecy, au pied des montagnes"></button>
+          <figcaption><h3>Une balade en bateau</h3>Une croisière sur le lac avec la Compagnie des bateaux, au départ d'Annecy.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Tunnel_de_la_piste_cyclable_du_lac_d%27Annecy_%C3%A0_Duingt_-_panoramio.jpg/960px-Tunnel_de_la_piste_cyclable_du_lac_d%27Annecy_%C3%A0_Duingt_-_panoramio.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Tunnel_de_la_piste_cyclable_du_lac_d%27Annecy_%C3%A0_Duingt_-_panoramio.jpg/1920px-Tunnel_de_la_piste_cyclable_du_lac_d%27Annecy_%C3%A0_Duingt_-_panoramio.jpg" width="960" height="720" loading="lazy" alt="Tunnel de la piste cyclable du lac d&#x27;Annecy, à Duingt"></button>
+          <figcaption><h3>Le tour du lac à vélo</h3>42 km par la piste cyclable, un parcours facile et agréable.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lake_Annecy_%40_Angon_%40_Talloires_%2815336193331%29.jpg/960px-Lake_Annecy_%40_Angon_%40_Talloires_%2815336193331%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lake_Annecy_%40_Angon_%40_Talloires_%2815336193331%29.jpg/1920px-Lake_Annecy_%40_Angon_%40_Talloires_%2815336193331%29.jpg" width="960" height="720" loading="lazy" style="object-position:50% 75%" alt="Bateaux au mouillage sur l&#x27;eau turquoise du lac d&#x27;Annecy, à Angon"></button>
+          <figcaption><h3>Les plages de la Brune et d'Angon</h3>Pour se baigner : la Brune à Veyrier-du-Lac, Angon à Talloires.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="visites">
+    <div class="large">
+      <h2>Les visites</h2>
+      <div class="grille pieces">
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Palais_de_l%27Ile_%40_Old_Town_%40_Annecy_%2837102369840%29.jpg/960px-Palais_de_l%27Ile_%40_Old_Town_%40_Annecy_%2837102369840%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Palais_de_l%27Ile_%40_Old_Town_%40_Annecy_%2837102369840%29.jpg/1920px-Palais_de_l%27Ile_%40_Old_Town_%40_Annecy_%2837102369840%29.jpg" width="960" height="640" loading="lazy" alt="Le palais de l&#x27;Île et les terrasses au bord du canal, dans la vieille ville d&#x27;Annecy"></button>
+          <figcaption><h3>La vieille ville d'Annecy</h3>Ses canaux, ses arcades et le palais de l'Île. À 18 minutes en voiture.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Haute-Savoie_%28septembre_2013%29_128.JPG/960px-Haute-Savoie_%28septembre_2013%29_128.JPG" data-grande="https://upload.wikimedia.org/wikipedia/commons/1/11/Haute-Savoie_%28septembre_2013%29_128.JPG" width="960" height="719" loading="lazy" style="object-position:50% 60%" alt="Le château d&#x27;Annecy au-dessus des toits de la ville"></button>
+          <figcaption><h3>Le château d'Annecy</h3>Il domine la vieille ville.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ch%C3%A2teau_de_Menthon-Saint-Bernard_%282013%29.JPG/960px-Ch%C3%A2teau_de_Menthon-Saint-Bernard_%282013%29.JPG" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ch%C3%A2teau_de_Menthon-Saint-Bernard_%282013%29.JPG/1920px-Ch%C3%A2teau_de_Menthon-Saint-Bernard_%282013%29.JPG" width="960" height="721" loading="lazy" alt="Le château de Menthon-Saint-Bernard devant la forêt en automne"></button>
+          <figcaption><h3>Le château de Menthon-Saint-Bernard</h3>Un château perché au-dessus du lac, avec ses tourelles.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ch%C3%A2teau_de_Montrottier.jpg/960px-Ch%C3%A2teau_de_Montrottier.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ch%C3%A2teau_de_Montrottier.jpg/1920px-Ch%C3%A2teau_de_Montrottier.jpg" width="960" height="640" loading="lazy" alt="Le château de Montrottier et son donjon rond"></button>
+          <figcaption><h3>Le château de Montrottier</h3>Un château fort à Lovagny, tout près des gorges du Fier.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gorges-du-Fier_%28Haute_Savoie%29.JPG/960px-Gorges-du-Fier_%28Haute_Savoie%29.JPG" data-grande="https://upload.wikimedia.org/wikipedia/commons/b/b0/Gorges-du-Fier_%28Haute_Savoie%29.JPG" width="960" height="1280" loading="lazy" alt="Les gorges du Fier, à Lovagny"></button>
+          <figcaption><h3>Les gorges du Fier</h3>Une passerelle accrochée à la roche, au-dessus de la rivière.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="plus-loin" class="blanche">
+    <div class="large">
+      <h2>Un peu plus loin</h2>
+      <p class="chapo">Pour une journée d'excursion.</p>
+      <div class="grille pieces">
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/La_Clusaz_%28ao%C3%BBt_2026%29.JPG/960px-La_Clusaz_%28ao%C3%BBt_2026%29.JPG" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/La_Clusaz_%28ao%C3%BBt_2026%29.JPG/1920px-La_Clusaz_%28ao%C3%BBt_2026%29.JPG" width="960" height="748" loading="lazy" alt="Le village de La Clusaz et son clocher, devant la chaîne des Aravis"></button>
+          <figcaption><h3>La Clusaz et Le Grand-Bornand</h3>Deux villages des Aravis, à 30 à 35 minutes. Ski l'hiver, randonnée l'été.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aiguille-du-Midi-summer.jpg/960px-Aiguille-du-Midi-summer.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aiguille-du-Midi-summer.jpg/1920px-Aiguille-du-Midi-summer.jpg" width="960" height="720" loading="lazy" alt="L&#x27;aiguille du Midi au-dessus des nuages et des glaciers"></button>
+          <figcaption><h3>Chamonix et l'aiguille du Midi</h3>À 1 h 15 de la maison. Le téléphérique monte à 3 842 m, face au Mont-Blanc.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Train_du_Montenvers_-_rame_53_au_Montenvers.jpg/960px-Train_du_Montenvers_-_rame_53_au_Montenvers.jpg" data-grande="https://upload.wikimedia.org/wikipedia/commons/6/6f/Train_du_Montenvers_-_rame_53_au_Montenvers.jpg" width="960" height="642" loading="lazy" alt="Le train rouge du Montenvers arrivant à la gare du haut"></button>
+          <figcaption><h3>Chamonix et le train du Montenvers</h3>Le petit train rouge à crémaillère monte voir la mer de Glace.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/La_rame_Marie_du_TMB_au_Nid_d%27Aigle_%28juin_2019%29_1.JPG/960px-La_rame_Marie_du_TMB_au_Nid_d%27Aigle_%28juin_2019%29_1.JPG" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/La_rame_Marie_du_TMB_au_Nid_d%27Aigle_%28juin_2019%29_1.JPG/1920px-La_rame_Marie_du_TMB_au_Nid_d%27Aigle_%28juin_2019%29_1.JPG" width="960" height="715" loading="lazy" alt="Le tramway du Mont-Blanc sur la voie du Nid d&#x27;Aigle"></button>
+          <figcaption><h3>Saint-Gervais et le tramway du Mont-Blanc</h3>L'été, il grimpe jusqu'au Nid d'Aigle. Hors saison, il s'arrête plus bas.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg/960px-Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg/1920px-Jet_d%27eau_de_Gen%C3%A8ve_%28swiss%29.jpg" width="960" height="1440" loading="lazy" style="object-position:50% 62%" alt="Le jet d&#x27;eau de Genève sur le lac Léman"></button>
+          <figcaption><h3>Genève</h3>Le jet d'eau, les bords du lac Léman et la vieille ville.</figcaption>
+        </figure>
+        <figure>
+          <button class="photo" type="button"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/THE_OLYMPIC_MUSEUM_Le_Mus%C3%A9e_Olympique_Lausanne_Switzerland_Ank_Kumar_Infosys_Limited_01.jpg/960px-THE_OLYMPIC_MUSEUM_Le_Mus%C3%A9e_Olympique_Lausanne_Switzerland_Ank_Kumar_Infosys_Limited_01.jpg" data-grande="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/THE_OLYMPIC_MUSEUM_Le_Mus%C3%A9e_Olympique_Lausanne_Switzerland_Ank_Kumar_Infosys_Limited_01.jpg/1920px-THE_OLYMPIC_MUSEUM_Le_Mus%C3%A9e_Olympique_Lausanne_Switzerland_Ank_Kumar_Infosys_Limited_01.jpg" width="960" height="701" loading="lazy" alt="Panneau « Le Musée Olympique » à Lausanne"></button>
+          <figcaption><h3>Le Musée olympique à Lausanne</h3>L'histoire des Jeux, au bord du lac Léman.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserver">
+    <div class="large">
+      <h2>Envie de venir ?</h2>
+      <p>Avant une sortie, vérifiez les horaires et les dates d'ouverture : beaucoup de sites ferment ou changent d'horaires hors saison.</p>
+      <div class="actions">
+        <a class="bouton" href="https://airbnb.com/h/naveslacmontagne" target="_blank" rel="noopener" data-goatcounter-click="airbnb-fr-region" data-goatcounter-title="Clic vers Airbnb (fr, page région)">Voir les disponibilités sur Airbnb</a>
+        <a class="bouton clair sans-fleche" href="index.html">Découvrir la maison</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="credits">
+    <details class="large">
+      <summary>Crédits photos</summary>
+      <ul>
+        <li>Le col de la Forclaz : <a href="https://commons.wikimedia.org/wiki/File:Parapente_@_Aire_de_d%C3%A9collage_@_Col_de_la_Forclaz_(51221960136).jpg" target="_blank" rel="noopener">Guilhem Vellut</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>Le sommet du Semnoz : <a href="https://commons.wikimedia.org/wiki/File:Vaches_au_sommet_du_Semnoz_et_Mont-Blanc_(septembre_2020).JPG" target="_blank" rel="noopener">Florian Pépellin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li>Le sommet du Parmelan : <a href="https://commons.wikimedia.org/wiki/File:Refuge_Camille_Dunant_@_Hike_to_Parmelan_(48505071487).jpg" target="_blank" rel="noopener">Guilhem Vellut</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>Le Pas du Roc : <a href="https://commons.wikimedia.org/wiki/File:Cascade_du_Pas_du_Roc_@_Thorens-Gli%C3%A8res_(51175981231).jpg" target="_blank" rel="noopener">Guilhem Vellut</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>Une balade en bateau : <a href="https://commons.wikimedia.org/wiki/File:Cruise_boat_@_Lake_Annecy_@_On_the_way_back_to_Annecy_@_Hike_to_Chalets_de_l%27Eau_Froide_et_Plan_de_France_(15207477377).jpg" target="_blank" rel="noopener">Guilhem Vellut</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>Le tour du lac à vélo : <a href="https://commons.wikimedia.org/wiki/File:Tunnel_de_la_piste_cyclable_du_lac_d%27Annecy_%C3%A0_Duingt_-_panoramio.jpg" target="_blank" rel="noopener">Eric Bajart</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li>Les plages de la Brune et d'Angon : <a href="https://commons.wikimedia.org/wiki/File:Lake_Annecy_@_Angon_@_Talloires_(15336193331).jpg" target="_blank" rel="noopener">Guilhem Vellut</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>La vieille ville d'Annecy : <a href="https://commons.wikimedia.org/wiki/File:Palais_de_l%27Ile_@_Old_Town_@_Annecy_(37102369840).jpg" target="_blank" rel="noopener">Guilhem Vellut</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>Le château d'Annecy : <a href="https://commons.wikimedia.org/wiki/File:Haute-Savoie_(septembre_2013)_128.JPG" target="_blank" rel="noopener">Daniel Culsan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li>Le château de Menthon-Saint-Bernard : <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Menthon-Saint-Bernard_(2013).JPG" target="_blank" rel="noopener">Florian Pépellin</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li>Le château de Montrottier : <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Montrottier.jpg" target="_blank" rel="noopener">Dmitry A. Mottl</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li>Les gorges du Fier : <a href="https://commons.wikimedia.org/wiki/File:Gorges-du-Fier_(Haute_Savoie).JPG" target="_blank" rel="noopener">Zivax</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li>La Clusaz et Le Grand-Bornand : <a href="https://commons.wikimedia.org/wiki/File:La_Clusaz_(ao%C3%BBt_2026).JPG" target="_blank" rel="noopener">Florian Pépellin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li>Chamonix et l'aiguille du Midi : <a href="https://commons.wikimedia.org/wiki/File:Aiguille-du-Midi-summer.jpg" target="_blank" rel="noopener">Martin Janner</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+        <li>Chamonix et le train du Montenvers : <a href="https://commons.wikimedia.org/wiki/File:Train_du_Montenvers_-_rame_53_au_Montenvers.jpg" target="_blank" rel="noopener">trams aux fils.</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
+        <li>Saint-Gervais et le tramway du Mont-Blanc : <a href="https://commons.wikimedia.org/wiki/File:La_rame_Marie_du_TMB_au_Nid_d%27Aigle_(juin_2019)_1.JPG" target="_blank" rel="noopener">Florian Pépellin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li>Genève : <a href="https://commons.wikimedia.org/wiki/File:Jet_d%27eau_de_Gen%C3%A8ve_(swiss).jpg" target="_blank" rel="noopener">Wikibusters</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+        <li>Le Musée olympique à Lausanne : <a href="https://commons.wikimedia.org/wiki/File:THE_OLYMPIC_MUSEUM_Le_Mus%C3%A9e_Olympique_Lausanne_Switzerland_Ank_Kumar_Infosys_Limited_01.jpg" target="_blank" rel="noopener">Ank Kumar</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+      </ul>
+      <p>Photos issues de Wikimedia Commons, recadrées à l'affichage.</p>
+    </details>
+  </div>
+</main>
+
+<footer>
+  <div class="large">Nâves-Parmelan, Haute-Savoie. Meublé de tourisme classé 3 étoiles, enregistrement n° 74198000009BM.</div>
+</footer>
+
+<dialog aria-label="Photo agrandie">
+  <button class="fermer" type="button">Fermer</button>
+  <img src="data:," alt="">
+  <div class="bas"><button class="avant" type="button">Précédente</button><span></span><button class="apres" type="button">Suivante</button></div>
+</dialog>
+
+<script>
+(function () {
+  var boite = document.querySelector('dialog');
+  var grande = boite.querySelector('img');
+  var legende = boite.querySelector('span');
+  var photos = Array.prototype.slice.call(document.querySelectorAll('.photo'));
+  var rang = 0;
+  function montrer(i) {
+    rang = (i + photos.length) % photos.length;
+    var source = photos[rang].querySelector('img');
+    grande.src = source.dataset.grande;
+    grande.alt = source.alt;
+    legende.textContent = source.alt;
+  }
+  photos.forEach(function (bouton, i) {
+    bouton.setAttribute('aria-label', 'Agrandir : ' + bouton.querySelector('img').alt);
+    bouton.addEventListener('click', function () { montrer(i); boite.showModal(); });
+  });
+  boite.querySelector('.fermer').addEventListener('click', function () { boite.close(); });
+  boite.querySelector('.avant').addEventListener('click', function () { montrer(rang - 1); });
+  boite.querySelector('.apres').addEventListener('click', function () { montrer(rang + 1); });
+  boite.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') montrer(rang - 1);
+    if (e.key === 'ArrowRight') montrer(rang + 1);
+  });
+  boite.addEventListener('click', function (e) { if (e.target === boite) boite.close(); });
+})();
+</script>
+<script data-goatcounter="https://maison-naves.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
