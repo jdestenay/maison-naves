@@ -55,6 +55,7 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .bouton.clair { background: rgba(15,42,45,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.75); }
 .bouton.clair:hover { background: var(--sapin-fonce); }
 .bouton.clair::before { content: ""; display: inline-block; margin-right: .6rem; border: solid transparent; border-width: .4rem 0 .4rem .65rem; border-left-color: var(--tulipe); }
+.bouton.sans-fleche::before { display: none; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
@@ -265,6 +266,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <div class="actions">
       <a class="bouton" href="https://airbnb.com/h/naveslacmontagne" target="_blank" rel="noopener" data-goatcounter-click="airbnb-zh-haut" data-goatcounter-title="Clic vers Airbnb (zh, haut de page)">在Airbnb查看空房</a>
       <a class="bouton clair voir-video" href="https://youtu.be/sMzJZMvynDE" data-goatcounter-click="video-zh" data-goatcounter-title="Vidéo (zh)">观看房屋视频</a>
+      <a class="bouton clair sans-fleche" href="que-faire-zh.html" data-goatcounter-click="region-zh-haut" data-goatcounter-title="Que faire dans la région (zh, haut de page)">周边游玩推荐</a>
     </div>
   </div>
 </header>
@@ -422,6 +424,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
             <div><dt>Glières高原</dt><dd>车程35分钟</dd></div>
             <div><dt>夏蒙尼（Chamonix）</dt><dd>车程1小时15分钟</dd></div>
           </dl>
+          <a class="bouton" style="margin-top:1.75rem" href="que-faire-zh.html" data-goatcounter-click="region-zh-autour" data-goatcounter-title="Que faire dans la région (zh, temps de trajet)">周边游玩推荐</a>
         </div>
       </div>
       <div class="trio">

@@ -12,6 +12,15 @@
 <meta property="og:image" content="https://maison-naves.destenay.eu/images/lac-annecy.jpg">
 <meta property="og:url" content="https://maison-naves.destenay.eu/que-faire.html">
 <link rel="canonical" href="https://maison-naves.destenay.eu/que-faire.html">
+<link rel="alternate" hreflang="fr" href="https://maison-naves.destenay.eu/que-faire.html">
+<link rel="alternate" hreflang="en" href="https://maison-naves.destenay.eu/que-faire-en.html">
+<link rel="alternate" hreflang="de" href="https://maison-naves.destenay.eu/que-faire-de.html">
+<link rel="alternate" hreflang="nl" href="https://maison-naves.destenay.eu/que-faire-nl.html">
+<link rel="alternate" hreflang="es" href="https://maison-naves.destenay.eu/que-faire-es.html">
+<link rel="alternate" hreflang="pt" href="https://maison-naves.destenay.eu/que-faire-pt.html">
+<link rel="alternate" hreflang="it" href="https://maison-naves.destenay.eu/que-faire-it.html">
+<link rel="alternate" hreflang="zh" href="https://maison-naves.destenay.eu/que-faire-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://maison-naves.destenay.eu/que-faire-en.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23173b3f'/%3E%3Cpath d='M4 25 13 10l5 8 3-4 7 11z' fill='%23f2c230'/%3E%3C/svg%3E">
 <style>
 :root {
@@ -203,6 +212,19 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 <body>
 
 <header class="ouverture courte">
+  <details class="langues">
+    <summary aria-label="Langue : FR">FR</summary>
+    <nav aria-label="Langue">
+    <a href="que-faire.html" lang="fr" hreflang="fr" aria-current="page">Français</a>
+    <a href="que-faire-en.html" lang="en" hreflang="en">English</a>
+    <a href="que-faire-de.html" lang="de" hreflang="de">Deutsch</a>
+    <a href="que-faire-nl.html" lang="nl" hreflang="nl">Nederlands</a>
+    <a href="que-faire-es.html" lang="es" hreflang="es">Español</a>
+    <a href="que-faire-pt.html" lang="pt" hreflang="pt">Português</a>
+    <a href="que-faire-it.html" lang="it" hreflang="it">Italiano</a>
+    <a href="que-faire-zh.html" lang="zh-Hans" hreflang="zh">中文</a>
+    </nav>
+  </details>
   <a class="avis" href="index.html">← La maison</a>
   <img src="images/lac-annecy.jpg" srcset="images/lac-annecy-800.jpg 800w, images/lac-annecy.jpg 1800w" sizes="100vw" width="1800" height="1011" fetchpriority="high" alt="Le pont des Amours et le lac d'Annecy, avec les montagnes derrière">
   <div class="large">
@@ -419,6 +441,21 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     if (e.key === 'ArrowRight') montrer(rang + 1);
   });
   boite.addEventListener('click', function (e) { if (e.target === boite) boite.close(); });
+})();
+</script>
+<script>
+(function () {
+  document.querySelectorAll('.langues a').forEach(function (lien) {
+    lien.addEventListener('click', function () {
+      try { localStorage.setItem('langue', lien.hreflang); } catch (e) {}
+    });
+  });
+  // Site d'origine du visiteur, conservé après la redirection de langue (statistiques)
+  try {
+    var origine = sessionStorage.getItem('origine');
+    sessionStorage.removeItem('origine');
+    if (origine) window.goatcounter = { referrer: origine };
+  } catch (e) {}
 })();
 </script>
 <script data-goatcounter="https://maison-naves.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

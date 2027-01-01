@@ -55,6 +55,7 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .bouton.clair { background: rgba(15,42,45,.6); color: var(--blanc); box-shadow: inset 0 0 0 2px rgba(255,255,255,.75); }
 .bouton.clair:hover { background: var(--sapin-fonce); }
 .bouton.clair::before { content: ""; display: inline-block; margin-right: .6rem; border: solid transparent; border-width: .4rem 0 .4rem .65rem; border-left-color: var(--tulipe); }
+.bouton.sans-fleche::before { display: none; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1rem; }
 
 /* Ouverture */
@@ -265,6 +266,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
     <div class="actions">
       <a class="bouton" href="https://airbnb.com/h/naveslacmontagne" target="_blank" rel="noopener" data-goatcounter-click="airbnb-pt-haut" data-goatcounter-title="Clic vers Airbnb (pt, haut de page)">Ver a disponibilidade no Airbnb</a>
       <a class="bouton clair voir-video" href="https://youtu.be/sMzJZMvynDE" data-goatcounter-click="video-pt" data-goatcounter-title="Vidéo (pt)">Ver o vídeo da casa</a>
+      <a class="bouton clair sans-fleche" href="que-faire-pt.html" data-goatcounter-click="region-pt-haut" data-goatcounter-title="Que faire dans la région (pt, haut de page)">O que fazer na região</a>
     </div>
   </div>
 </header>
@@ -422,6 +424,7 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
             <div><dt>Planalto de Glières</dt><dd>35 min de carro</dd></div>
             <div><dt>Chamonix</dt><dd>1 h 15 min de carro</dd></div>
           </dl>
+          <a class="bouton" style="margin-top:1.75rem" href="que-faire-pt.html" data-goatcounter-click="region-pt-autour" data-goatcounter-title="Que faire dans la région (pt, temps de trajet)">O que fazer na região</a>
         </div>
       </div>
       <div class="trio">
