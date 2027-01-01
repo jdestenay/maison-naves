@@ -61,7 +61,6 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 /* Ouverture */
 .ouverture { position: relative; min-height: min(92vh, 52rem); display: flex; align-items: flex-end; background: var(--sapin-fonce); color: var(--blanc); }
 .ouverture > img { position: absolute; inset: 0; height: 100%; object-fit: cover; object-position: 45% 40%; }
-.ouverture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,30,33,.9) 0%, rgba(10,30,33,.6) 38%, rgba(10,30,33,0) 72%); }
 .ouverture .large { position: relative; z-index: 1; width: 100%; padding-block: 8rem clamp(2.25rem, 5vw, 4rem); }
 .ouverture h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.4vw, 4.75rem); }
 .ouverture p { max-width: 35rem; margin: 1.1rem 0 1.75rem; font-size: 1.15rem; line-height: 1.5; }
@@ -199,8 +198,8 @@ dialog iframe { align-self: center; width: min(100%, calc((100dvh - 6rem) * 16 /
 .ouverture.courte h1 { font-size: clamp(2.2rem, 5.4vw, 4rem); }
 .ouverture.courte p { margin-bottom: 0; }
 .ouverture.courte > img { object-position: 60% 45%; }
-.ouverture.courte::after { background: linear-gradient(to top, rgba(10,30,33,.45) 0%, rgba(10,30,33,.24) 45%, rgba(10,30,33,0) 75%); }
-.ouverture.courte h1, .ouverture.courte p { text-shadow: 0 1px 3px rgba(10,30,33,.75), 0 0 18px rgba(10,30,33,.6); }
+.ouverture h1 { text-shadow: 0 0 2px rgba(10,30,33,.8), 0 1px 10px rgba(10,30,33,.8), 0 2px 28px rgba(10,30,33,.7); }
+.ouverture p { font-weight: 600; text-shadow: 0 0 2px rgb(10,30,33), 0 0 5px rgba(10,30,33,.95), 0 0 12px rgba(10,30,33,.9), 0 0 24px rgba(10,30,33,.8); }
 .sommaire a { color: inherit; font-weight: 600; text-underline-offset: .25em; }
 .sommaire a:hover { color: var(--tulipe); }
 .blanche { background: var(--blanc); }
